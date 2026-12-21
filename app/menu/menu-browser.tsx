@@ -23,28 +23,41 @@ function revealDestination(id: string) {
   return destination;
 }
 
+// Use the original image dimensions so each photograph keeps its natural
+// proportions, instead of cropping it into a narrow accordion thumbnail.
+const sectionPhotoSizes: Record<string, { width: number; height: number }> = {
+  "/images/menu/breakfast.webp": { width: 640, height: 516 },
+  "/images/menu/lunch.webp": { width: 550, height: 422 },
+  "/images/beverages.jpg": { width: 1920, height: 2382 },
+};
+
 function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
-  const singleCategory = group.categories.length === 1;
+  const categories = group.categories.filter(category => group.categories.length > 1 || category.title !== group.title);
+  const photoSize = group.image ? sectionPhotoSizes[group.image] ?? { width: 640, height: 480 } : null;
   return (
     <details id={group.id} className="rc-menu-group rc-menu-anchor" open={searching || group.id === "Breakfast"}>
-      <summary className={`rc-menu-group-header${group.image ? " rc-menu-group-with-photo" : ""}`}>
+      <summary className="rc-menu-group-header">
         <span className="rc-menu-group-title">
           <span className="rc-menu-group-name">{group.title}</span>
           <span className="rc-menu-chevron" aria-hidden="true" />
         </span>
-        {group.image && (
-          <span className={`rc-menu-group-image${group.id === "Lunch" ? " rc-menu-lunch-crop" : ""}`}>
-            <Image src={group.image} alt="" fill sizes="(max-width: 599px) 33vw, 300px" unoptimized />
-          </span>
-        )}
       </summary>
       {group.id === "Drinks" && <span className="rc-menu-anchor rc-menu-anchor-alias" id="Beverages" aria-hidden="true" />}
-      {!searching && !singleCategory && (
-        <nav className="rc-menu-category-nav" aria-label={`${group.title} categories`}>
-          {group.categories.map((category) => (
-            <a href={`#${category.id}`} key={category.id} onClick={() => revealDestination(category.id)}>{category.title}</a>
-          ))}
-        </nav>
+      {!searching && (group.image || categories.length > 0) && (
+        <div className={`rc-menu-group-intro${group.image ? " rc-menu-group-intro-with-photo" : ""}`}>
+          {group.image && photoSize && (
+            <div className="rc-menu-group-photo">
+              <Image src={group.image} alt="" width={photoSize.width} height={photoSize.height} sizes="(max-width: 699px) 100vw, 340px" unoptimized />
+            </div>
+          )}
+          {categories.length > 0 && (
+            <nav className="rc-menu-category-nav" aria-label={`${group.title} categories`}>
+              {categories.map((category) => (
+                <a href={`#${category.id}`} key={category.id} onClick={() => revealDestination(category.id)}>{category.title}</a>
+              ))}
+            </nav>
+          )}
+        </div>
       )}
       <div className="rc-menu-categories">
         {group.categories.map((category) => (

@@ -94,7 +94,21 @@ test("only main regular sections expand, breakfast defaults open, weekly special
   assert.ok(browser.indexOf('aria-label="Prices and payment"') < browser.indexOf('<WeeklySpecials specials='));
   assert.equal((browser.match(/data.notes.pricing/g) || []).length, 1);
   assert.equal((browser.match(/data.notes.payment/g) || []).length, 1);
-  assert.match(read("app/menu/menu.css"), /rc-menu-lunch-crop img \{ transform: scale\(1.55\)/);
+  assert.doesNotMatch(browser, /rc-menu-lunch-crop|rc-menu-group-with-photo/);
+});
+test("section pictures appear in the expanded body, uncropped, alongside category links", () => {
+  const browser = read("app/menu/menu-browser.tsx");
+  const group = browser.slice(browser.indexOf("function Group("), browser.indexOf("export default function MenuBrowser"));
+  const header = group.slice(group.indexOf("<summary"), group.indexOf("</summary>"));
+  assert.doesNotMatch(header, /<Image|group.image/);
+  assert.match(header, /group.title/);
+  assert.ok(group.indexOf("</summary>") < group.indexOf("<Image"));
+  assert.match(group, /rc-menu-group-intro-with-photo/);
+  assert.match(group, /<nav className="rc-menu-category-nav"/);
+  assert.match(group, /category.title !== group.title/);
+  const css = read("app/menu/menu.css");
+  assert.match(css, /\.rc-menu-group-photo img \{[\s\S]*?height: auto;[\s\S]*?object-fit: contain;/);
+  assert.doesNotMatch(css, /rc-menu-lunch-crop|rc-menu-group-with-photo|rc-menu-group-image/);
 });
 
 test("the original menu hero photos and centred single-column specials style are local", () => {
