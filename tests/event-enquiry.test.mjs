@@ -29,7 +29,7 @@ test("three unique Netlify forms preserve all nine event fields and static decla
   const blueprint=read("public/__forms.html");
   const client=read("app/events/event-enquiry-form.tsx");
   assert.deepEqual([...blueprint.matchAll(/<form name="([^"]+)"/g)].map(m=>m[1]),["contact","event-catering","event-cocktail","event-a-la-carte"]);
-  const names=html=>[...html.matchAll(/<(?:input|textarea|select)\b[^>]*?\bname="([^"]+)"/g)].map(m=>m[1]).sort();
+  const names=html=>[...html.matchAll(/<(?:input|textarea|select|CustomDropdown|CustomCalendar)\b[^>]*?\bname="([^"]+)"/g)].map(m=>m[1]).sort();
   const expected=["bot-field","email","event-date","event-type","finish-time","form-name","guest-count","more-info","name","phone","start-time"];
   assert.deepEqual(names(client),expected);
   for(const config of Object.values(enquiryConfig)){
@@ -43,7 +43,7 @@ test("three unique Netlify forms preserve all nine event fields and static decla
   assert.match(client,/name="form-name" value=\{config.formName\}/);
   assert.match(client,/fetch\("\/__forms\.html"/);
   assert.match(client,/application\/x-www-form-urlencoded/);
-  assert.match(client,/form\.reset\(\);\s*setStatus\("success"\)/);
+  assert.match(client,/form\.reset\(\);[\s\S]*?setStatus\("success"\)/);
   assert.match(client,/if \(sending\.current\) return/);
   assert.match(client,/catch \{\s*setStatus\("error"\)/);
 });

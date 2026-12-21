@@ -1,28 +1,35 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import type { FormEvent } from "react";
 import { eventTypes, finishTimes, nairobiToday, startTimes, validateEventEnquiry } from "./enquiry-config";
 import type { EventEnquiryConfig } from "./enquiry-config";
+import { CustomDropdown, CustomCalendar } from "../components/form-controls";
 
 type Status = "idle" | "sending" | "success" | "error";
 
 export default function EventEnquiryForm({ config }: { config: EventEnquiryConfig }) {
   const [status, setStatus] = useState<Status>("idle");
   const sending = useRef(false);
-  const date = useRef<HTMLInputElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+  const [values, setValues] = useState({ "event-type": "", "event-date": "", "start-time": "", "finish-time": "" });
+  const [fieldIssue, setFieldIssue] = useState<{ field: string; message: string } | null>(null);
 
-  useEffect(() => {
-    if (date.current) date.current.min = nairobiToday();
-  }, []);
-
-  function clearValidation(event: FormEvent<HTMLFormElement>) {
-    for (const field of Array.from(event.currentTarget.elements)) {
-      if (field instanceof HTMLInputElement || field instanceof HTMLSelectElement || field instanceof HTMLTextAreaElement) {
-        field.setCustomValidity("");
-      }
+  function clearValidation() {
+    for (const field of Array.from(formRef.current?.elements ?? [])) {
+      if (field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement) field.setCustomValidity("");
     }
+    setFieldIssue(null);
     if (status === "success") setStatus("idle");
+  }
+
+  function changeValue(field: keyof typeof values, value: string) {
+    setValues(current => ({ ...current, [field]: value }));
+    clearValidation();
+  }
+
+  function issueFor(field: string) {
+    return fieldIssue?.field === field ? fieldIssue.message : undefined;
   }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
@@ -30,7 +37,6 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
     if (sending.current) return;
 
     const form = event.currentTarget;
-    if (date.current) date.current.min = nairobiToday();
     if (!form.reportValidity()) return;
     const payload = new URLSearchParams();
     for (const [name, value] of new FormData(form)) {
@@ -39,9 +45,17 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
 
     const issue = validateEventEnquiry(payload, config);
     if (issue) {
-      const field = form.elements.namedItem(issue.field) as HTMLInputElement | HTMLSelectElement;
-      field.setCustomValidity(issue.message);
-      field.reportValidity();
+      const customIds: Record<string, string> = {
+        "event-type": "event-type", "event-date": "event-date", "start-time": "event-start-time", "finish-time": "event-finish-time",
+      };
+      if (customIds[issue.field]) {
+        setFieldIssue(issue);
+        document.getElementById(customIds[issue.field])?.focus();
+      } else {
+        const field = form.elements.namedItem(issue.field) as HTMLInputElement;
+        field.setCustomValidity(issue.message);
+        field.reportValidity();
+      }
       return;
     }
 
@@ -58,6 +72,8 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
         throw new Error("Form submission failed");
       }
       form.reset();
+      setValues({ "event-type": "", "event-date": "", "start-time": "", "finish-time": "" });
+      setFieldIssue(null);
       setStatus("success");
     } catch {
       setStatus("error");
@@ -67,7 +83,7 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
   }
 
   return (
-    <form className="contact-form event-enquiry-form" name={config.formName} method="POST" action="/__forms.html" aria-labelledby="event-enquiry-heading" onSubmit={submit} onChange={clearValidation}>
+    <form ref={formRef} className="contact-form event-enquiry-form" name={config.formName} method="POST" action="/__forms.html" aria-labelledby="event-enquiry-heading" onSubmit={submit} onChange={clearValidation}>
       <input type="hidden" name="form-name" value={config.formName} />
       <div hidden>
         <label htmlFor="event-bot-field">Leave this field empty</label>
@@ -88,11 +104,9 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
             <input id="event-email" name="email" type="email" autoComplete="email" maxLength={254} required />
           </div>
           <div className="contact-field">
-            <label htmlFor="event-type">Type of event <span aria-hidden="true">*</span></label>
-            <select id="event-type" name="event-type" defaultValue="" required>
-              <option value="" disabled>Select event type</option>
-              {eventTypes.map(type => <option key={type} value={type}>{type}</option>)}
-            </select>
+            <label id="event-type-label" htmlFor="event-type">Type of event <span aria-hidden="true">*</span></label>
+            <CustomDropdown id="event-type" name="event-type" options={eventTypes} value={values["event-type"]} onChange={value => changeValue("event-type", value)}
+              placeholder="Select event type" required disabled={status === "sending"} error={issueFor("event-type")} />
           </div>
           <div className="contact-field">
             <label htmlFor="event-guests">Number of guests <span aria-hidden="true">*</span></label>
@@ -100,23 +114,20 @@ export default function EventEnquiryForm({ config }: { config: EventEnquiryConfi
             <span className="event-field-hint" id="event-guest-limit">{config.capacity}</span>
           </div>
           <div className="contact-field contact-field-wide">
-            <label htmlFor="event-date">Event date <span aria-hidden="true">*</span></label>
-            <input id="event-date" name="event-date" type="date" ref={date} onFocus={event => { event.currentTarget.min = nairobiToday(); }} required aria-describedby="event-date-hint" />
+            <label id="event-date-label" htmlFor="event-date">Event date <span aria-hidden="true">*</span></label>
+            <CustomCalendar id="event-date" name="event-date" value={values["event-date"]} onChange={value => changeValue("event-date", value)}
+              placeholder="Select event date" required disabled={status === "sending"} error={issueFor("event-date")} describedBy="event-date-hint" getMinimumDate={nairobiToday} weekdays={[1, 2, 3, 4, 5]} />
             <span className="event-field-hint" id="event-date-hint">Monday to Friday only.</span>
           </div>
           <div className="contact-field">
-            <label htmlFor="event-start-time">Starting time <span aria-hidden="true">*</span></label>
-            <select id="event-start-time" name="start-time" defaultValue="" required aria-describedby="event-timezone">
-              <option value="" disabled>Select starting time</option>
-              {startTimes.map(time => <option key={time.label} value={time.label}>{time.label}</option>)}
-            </select>
+            <label id="event-start-time-label" htmlFor="event-start-time">Starting time <span aria-hidden="true">*</span></label>
+            <CustomDropdown id="event-start-time" name="start-time" options={startTimes.map(time => time.label)} value={values["start-time"]} onChange={value => changeValue("start-time", value)}
+              placeholder="Select starting time" required disabled={status === "sending"} error={issueFor("start-time")} describedBy="event-timezone" />
           </div>
           <div className="contact-field">
-            <label htmlFor="event-finish-time">Finishing time <span aria-hidden="true">*</span></label>
-            <select id="event-finish-time" name="finish-time" defaultValue="" required aria-describedby="event-timezone">
-              <option value="" disabled>Select finishing time</option>
-              {finishTimes.map(time => <option key={time.label} value={time.label}>{time.label}</option>)}
-            </select>
+            <label id="event-finish-time-label" htmlFor="event-finish-time">Finishing time <span aria-hidden="true">*</span></label>
+            <CustomDropdown id="event-finish-time" name="finish-time" options={finishTimes.map(time => time.label)} value={values["finish-time"]} onChange={value => changeValue("finish-time", value)}
+              placeholder="Select finishing time" required disabled={status === "sending"} error={issueFor("finish-time")} describedBy="event-timezone" />
           </div>
           <p className="event-field-hint event-timezone contact-field-wide" id="event-timezone">All times are local to Nairobi.</p>
           <div className="contact-field contact-field-wide">

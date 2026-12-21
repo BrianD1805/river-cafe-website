@@ -1,8 +1,12 @@
-# The River Café — Ver-0.006
+# The River Café — Ver-0.007
 
-Event Enquiry Pages. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All five remaining unpublished routes continue to display their internal Coming Soon pages.
+Custom Form Controls. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All five remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Shared custom dropdown and calendar controls on all three event enquiry forms, matching the River Café green, Ubuntu font and existing fields. The Contact Us form already contains no dropdown or date fields and is unchanged.
+- Calendar opens directly to the right of its trigger when room permits; otherwise immediately below or above, fitting the visible viewport. Dropdown is aligned to its trigger. Both track the trigger on scroll and resize, close on outside click/Escape, and support keyboard selection.
+- Date display uses British date formatting while the submitted value stays ISO YYYY-MM-DD. Calendar uses Nairobi date, disables weekends and past dates, and has month navigation and clear/close actions. Form error handling, guest capacity, time validation and the four Netlify definitions are unchanged.
 
 - Three dedicated event enquiry pages at the existing URLs /private-function, /private-cocktail-function and /newpage, with distinct original event photos, heading, capacity and form.
 - Preserves all nine original enquiry fields and published event type and time options. The enquiry form requires name, email, event type, guest count, event date, start and finish; phone and additional information are optional.
@@ -23,7 +27,7 @@ Event Enquiry Pages. Homepage event cards now all lead to /events; their approve
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.006, the npm semver is 0.6.0.
+The version display identifier is 0.007, the npm semver is 0.7.0.
 
 ## Deploy and activate the forms
 

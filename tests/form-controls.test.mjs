@@ -1,0 +1,76 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { popupPosition } from "../app/components/popup-position.ts";
+import { addDays, addMonths, dateLabel, eligibleDate, monthDays, monthStart, nextEligible, weekday } from "../app/components/calendar-dates.ts";
+const read = path => readFileSync(new URL(`../${path}`,import.meta.url),"utf8");
+const box = (left, top, width, height) => ({ left, top, width, height, right:left+width, bottom:top+height });
+test("calendar prefers a position immediately right of the actual trigger, not a remote viewport corner",()=>{
+  const anchor=box(470,220,324,49), bounds=box(0,0,1440,900);
+  const p=popupPosition(anchor,bounds,322,358,true);
+  assert.equal(p.placement,"right");
+  assert.equal(p.left,anchor.right+8);
+  assert.equal(p.top,anchor.top);
+  const low=popupPosition(box(470,820,324,49),bounds,322,358,true);
+  assert.equal(low.placement,"right");assert.equal(low.left,p.left);
+  assert.ok(low.top+358<=892);
+});
+test("narrow and edge-constrained calendars fall below or above, remain viewport bounded",()=>{
+  const phone=box(0,75,390,769);
+  const nearTop=box(34,160,322,49);
+  const low=box(34,729,322,49);
+  const p=popupPosition(nearTop,phone,322,358,true);
+  assert.equal(p.placement,"below");assert.equal(p.top,nearTop.bottom+8);
+  const q=popupPosition(low,phone,322,358,true);
+  assert.equal(q.placement,"above");assert.equal(q.top+358,low.top-8);
+  const tiny=popupPosition(box(17,300,286,49),box(0,75,320,645),322,400,true);
+  assert.ok(tiny.left>=8 && tiny.left+tiny.width<=312);
+  assert.ok(tiny.top>=83 && tiny.top+Math.min(400,tiny.maxHeight)<=712);
+});
+test("dropdown follows trigger width directly below, or flips immediately above when needed",()=>{
+  const bounds=box(0,0,1100,800);
+  const a=box(500,150,290,49);
+  const p=popupPosition(a,bounds,290,230,false);
+  assert.equal(p.placement,"below");assert.equal(p.left,a.left);assert.equal(p.width,a.width);assert.equal(p.top,a.bottom+8);
+  const low=box(500,690,290,49);
+  const q=popupPosition(low,bounds,290,230,false);
+  assert.equal(q.placement,"above");assert.equal(q.top+230,low.top-8);
+});
+test("calendar creates stable Monday-first grids and handles leap years, months and dates in UTC",()=>{
+  const days=monthDays("2026-12-01");
+  assert.equal(days.length,42);
+  assert.equal(weekday(days[0].date),1);
+  assert.equal(days.filter(d=>d.inMonth).length,31);
+  assert.equal(monthDays("2028-02-01").filter(d=>d.inMonth).length,29);
+  assert.equal(addDays("2028-02-29",1),"2028-03-01");
+  assert.equal(addMonths("2026-12-21",1),"2027-01-01");
+  assert.equal(monthStart("2026-12-21"),"2026-12-01");
+  assert.equal(dateLabel("2026-12-21"),"21 Dec 2026");
+});
+test("unavailable weekends and past event dates cannot be chosen; keyboard steps across weekends",()=>{
+  const min="2026-12-21", weekdays=[1,2,3,4,5];
+  assert.equal(eligibleDate("2026-12-18",min,weekdays),false);
+  assert.equal(eligibleDate("2026-12-26",min,weekdays),false);
+  assert.equal(eligibleDate("2026-12-27",min,weekdays),false);
+  assert.equal(eligibleDate("2026-12-21",min,weekdays),true);
+  assert.equal(nextEligible("2026-12-26",1,min,weekdays),"2026-12-28");
+  assert.equal(nextEligible("2026-12-27",-1,min,weekdays),"2026-12-25");
+  assert.equal(nextEligible("2026-12-20",-1,min,weekdays),null);
+});
+test("event enquiry controls use shared accessible dropdown and calendar components rather than native controls",()=>{
+  const form=read("app/events/event-enquiry-form.tsx");
+  const controls=read("app/components/form-controls.tsx");
+  assert.equal([...form.matchAll(/<CustomDropdown /g)].length,3);
+  assert.equal([...form.matchAll(/<CustomCalendar /g)].length,1);
+  assert.doesNotMatch(form,/<select\b|type="date"/);
+  assert.match(form,/weekdays=\{\[1, 2, 3, 4, 5\]\}/);
+  assert.match(form,/validateEventEnquiry\(payload, config\)/);
+  assert.match(controls,/role="combobox"/);
+  assert.match(controls,/role="listbox"/);
+  assert.match(controls,/role="dialog"/);
+  assert.match(controls,/role="grid"/);
+  assert.match(controls,/createPortal\(/);
+  assert.match(controls,/type="hidden" name=\{name\} value=\{value\}/);
+  assert.match(controls,/addEventListener\("scroll", schedule, true\)/);
+  assert.match(controls,/event.key === "Escape"/);
+});
