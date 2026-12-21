@@ -13,23 +13,23 @@ export default function WeeklySpecials({ specials }: { specials: MenuData["speci
     ? `${start.getUTCDate()}–${formatter.format(end)}`
     : `${formatter.format(start)} – ${formatter.format(end)}`;
   return (
-    <section id="WeeklySpecials" className="rc-menu-specials rc-menu-anchor" aria-labelledby="weekly-specials-title">
-      <div className="rc-specials-banner">
-        <div className="rc-specials-heading">
-          <h2 id="weekly-specials-title">Weekly Specials</h2>
-          <p className="rc-specials-dates">Valid <time dateTime={specials.validFrom}>{dateLabel}</time></p>
-          <p>Ask your waitron about availability and our daily specials.</p>
-        </div>
-        <div className="rc-specials-photo">
+    <details id="WeeklySpecials" className="rc-menu-specials rc-menu-anchor" open>
+      <summary className="rc-specials-banner">
+        <span className="rc-specials-heading">
+          <span id="weekly-specials-title" className="rc-specials-title">Weekly Specials <span className="rc-menu-chevron" aria-hidden="true" /></span>
+          <span className="rc-specials-dates">Valid <time dateTime={specials.validFrom}>{dateLabel}</time></span>
+          <span className="rc-specials-copy">Ask your waitron about availability and our daily specials.</span>
+        </span>
+        <span className="rc-specials-photo rc-menu-lunch-crop">
           <Image src="/images/menu/lunch.webp" alt="" fill sizes="(max-width: 599px) 100vw, 40vw" priority unoptimized />
-        </div>
-      </div>
+        </span>
+      </summary>
       <div className="rc-specials-categories">
         {specials.categories.map((category) => (
-          <div key={category.id} className="rc-specials-category" data-special-category={category.id}>
-            <h3>{category.title}</h3>
+          <details key={category.id} className="rc-specials-category" data-special-category={category.id} open>
+            <summary className="rc-specials-category-summary"><span>{category.title}</span><span className="rc-menu-chevron" aria-hidden="true" /></summary>
             <MenuItems items={category.items} />
-          </div>
+          </details>
         ))}
       </div>
       <div className="rc-specials-social">
@@ -37,6 +37,6 @@ export default function WeeklySpecials({ specials }: { specials: MenuData["speci
           Follow us on Instagram <strong>@RiverCafeNairobi</strong>
         </a>
       </div>
-    </section>
+    </details>
   );
 }

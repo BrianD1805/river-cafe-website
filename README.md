@@ -1,8 +1,11 @@
-# The River Café — Ver-0.008
+# The River Café — Ver-0.008.1
 
 Menu page. All regular menu sections and the existing weekly specials now have a complete, responsive menu design. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All four remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Ver-0.008.1: the regular menu sections and their categories are expandable native accordions; weekly specials remain open initially and can be collapsed. Section shortcuts and deep links open the correct panel; search opens matching results. The lunch photo is cropped closer in both appearances.
+- Separately structured description, listed ingredients, confirmed dietary tags, contains and may-contain allergens. Unreviewed tags/allergens remain null. Only original, clearly stated components are separated; mixed preparation/options/serving text remains in the description and all source text is retained.
 
 - Complete public menu: 263 regular entries across 36 categories and eight published weekly specials (19–25 December 2026). Source wording, descriptions and prices retained; the one missing standalone price is explicitly marked Ask for price. Eggs Benedict retains its published priced variants.
 - Weekly specials feature banner, section navigation, category shortcuts, searchable regular menu and all original menu content. Preserves homepage deep links.
@@ -31,7 +34,7 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.008, the npm semver is 0.8.0.
+The version display identifier is 0.008.1, the npm semver is 0.8.1.
 
 ## Deploy and activate the forms
 

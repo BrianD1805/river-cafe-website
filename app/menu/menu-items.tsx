@@ -1,4 +1,5 @@
 import type { MenuItem } from "./menu-data";
+import { allergenLabels, dietaryLabels } from "./food-info";
 
 export default function MenuItems({ items }: { items: MenuItem[] }) {
   return (
@@ -14,7 +15,32 @@ export default function MenuItems({ items }: { items: MenuItem[] }) {
               <span className="rc-menu-price rc-menu-unpriced">Ask for price</span>
             )}
           </div>
+          {Boolean(item.dietaryTags?.length) && (
+            <ul className="rc-menu-dietary-tags" aria-label="Dietary information">
+              {item.dietaryTags?.map((tag) => (
+                <li key={tag} className="rc-menu-dietary-tag">
+                  <span className="rc-menu-dietary-symbol" aria-hidden="true">{dietaryLabels[tag].symbol}</span>
+                  {dietaryLabels[tag].label}
+                </li>
+              ))}
+            </ul>
+          )}
           {item.description && <p className="rc-menu-description">{item.description}</p>}
+          {item.ingredients && (
+            <p className="rc-menu-ingredients"><strong>Listed ingredients:</strong> {item.ingredients}</p>
+          )}
+          {Boolean(item.allergens?.length) && (
+            <p className="rc-menu-allergen-line">
+              <span className="rc-menu-allergen-icon" aria-hidden="true">!</span>
+              <span><strong>Contains:</strong> {item.allergens?.map((id) => allergenLabels[id]).join(", ")}</span>
+            </p>
+          )}
+          {Boolean(item.mayContainAllergens?.length) && (
+            <p className="rc-menu-allergen-line">
+              <span className="rc-menu-allergen-icon" aria-hidden="true">!</span>
+              <span><strong>May contain:</strong> {item.mayContainAllergens?.map((id) => allergenLabels[id]).join(", ")}</span>
+            </p>
+          )}
         </li>
       ))}
     </ul>

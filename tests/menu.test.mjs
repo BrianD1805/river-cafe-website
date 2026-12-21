@@ -53,3 +53,37 @@ test("the menu page uses the typed dataset, section shortcuts and local photos",
   }
   assert.match(read("app/menu/weekly-specials.tsx"), /Valid/);
 });
+
+test("ingredient, description and food-information fields preserve existing text without inventing allergy claims", () => {
+  const items = [...regular, ...specials];
+  assert.equal(items.filter(item => item.ingredients).length, 90);
+  for (const item of items) {
+    assert.equal(typeof item.ingredients, "string");
+    assert.equal(typeof item.sourceDescription, "string");
+    assert.equal(item.allergens, null);
+    assert.equal(item.mayContainAllergens, null);
+    assert.equal(item.dietaryTags, null);
+    if (item.ingredients && item.description) {
+      assert.ok(item.sourceDescription.includes(item.ingredients) && item.sourceDescription.includes(item.description));
+    } else {
+      assert.equal(item.description || item.ingredients, item.sourceDescription);
+    }
+  }
+  const cobb = regular.find(item => item.name === "Cobb Salad");
+  assert.equal(cobb.description, "");
+  assert.equal(cobb.ingredients, "Chicken, bacon, avocado, egg, tomatoes, blue cheese");
+  assert.match(read("app/menu/menu-items.tsx"), /Listed ingredients:/);
+  assert.match(read("app/menu/menu-items.tsx"), /May contain:/);
+  assert.match(read("app/menu/food-info.ts"), /vegetarian/);
+  assert.match(read("app/menu/food-info.ts"), /vegan/);
+});
+
+test("all regular sections and weekly specials have native expandable panels and search/deep-link support", () => {
+  const browser = read("app/menu/menu-browser.tsx");
+  assert.match(browser, /<details id=\{group.id\}/);
+  assert.match(browser, /<summary className=/);
+  assert.match(browser, /element instanceof HTMLDetailsElement/);
+  assert.match(browser, /item.ingredients/);
+  assert.match(read("app/menu/weekly-specials.tsx"), /<details id="WeeklySpecials".* open>/);
+  assert.match(read("app/menu/menu.css"), /rc-menu-lunch-crop img \{ transform: scale\(1.55\)/);
+});

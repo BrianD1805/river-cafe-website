@@ -21,7 +21,12 @@
             "description": "With vegetables or salad",
             "prices": [
               "1,500/-"
-            ]
+            ],
+            "sourceDescription": "With vegetables or salad",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           }
         ]
       },
@@ -35,7 +40,12 @@
             "description": "",
             "prices": [
               "750/-"
-            ]
+            ],
+            "sourceDescription": "",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           }
         ]
       },
@@ -49,15 +59,25 @@
             "description": "",
             "prices": [
               "1,700/-"
-            ]
+            ],
+            "sourceDescription": "",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           },
           {
             "id": "special-1216052149",
             "name": "Satay Chicken Wrap",
-            "description": "Red cabbage, carrots, wrap, avocado, chips or salad",
+            "description": "",
             "prices": [
               "1,600/-"
-            ]
+            ],
+            "sourceDescription": "Red cabbage, carrots, wrap, avocado, chips or salad",
+            "ingredients": "Red cabbage, carrots, wrap, avocado, chips or salad",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           },
           {
             "id": "special-1716114854",
@@ -65,15 +85,25 @@
             "description": "Served with spinach and onion rice",
             "prices": [
               "1,400/-"
-            ]
+            ],
+            "sourceDescription": "Served with spinach and onion rice",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           },
           {
             "id": "special-1532884805",
             "name": "Caramelized Onion, Smashed Burger Quesadilla",
-            "description": "With cheddar cheese, Russian mayo, guacamole, salsa & sour cream",
+            "description": "",
             "prices": [
               "1,650/-"
-            ]
+            ],
+            "sourceDescription": "With cheddar cheese, Russian mayo, guacamole, salsa & sour cream",
+            "ingredients": "With cheddar cheese, Russian mayo, guacamole, salsa & sour cream",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           },
           {
             "id": "special-1850715105",
@@ -81,7 +111,12 @@
             "description": "Served with chips, glazed carrots and a choice of bearnaise or pepper sauce",
             "prices": [
               "3,700/-"
-            ]
+            ],
+            "sourceDescription": "Served with chips, glazed carrots and a choice of bearnaise or pepper sauce",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           }
         ]
       },
@@ -95,7 +130,12 @@
             "description": "With a scoop of vanilla ice-cream",
             "prices": [
               "900/-"
-            ]
+            ],
+            "sourceDescription": "With a scoop of vanilla ice-cream",
+            "ingredients": "",
+            "allergens": null,
+            "mayContainAllergens": null,
+            "dietaryTags": null
           }
         ]
       }
@@ -115,10 +155,15 @@
             {
               "id": "breakfast-all-day-breakfast-001",
               "name": "Steak & Eggs",
-              "description": "Pan-fried beef fillet, two eggs any style, grilled tomato, breakfast potatoes",
+              "description": "",
               "prices": [
                 "1,200/-"
-              ]
+              ],
+              "sourceDescription": "Pan-fried beef fillet, two eggs any style, grilled tomato, breakfast potatoes",
+              "ingredients": "Pan-fried beef fillet, two eggs any style, grilled tomato, breakfast potatoes",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "breakfast-all-day-breakfast-002",
@@ -126,13 +171,23 @@
               "description": "Served with brown, white or sour dough toast, breakfast potatoes, bacon & sausage, two eggs poached, fried, scrambled or boiled, 1,500/- ✦ without bacon, sausage 1.500/-",
               "prices": [
                 "1,500/-"
-              ]
+              ],
+              "sourceDescription": "Served with brown, white or sour dough toast, breakfast potatoes, bacon & sausage, two eggs poached, fried, scrambled or boiled, 1,500/- ✦ without bacon, sausage 1.500/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "breakfast-all-day-breakfast-003",
               "name": "Eggs Benedict",
-              "description": "Poached eggs, toasted brioche, hollandaise sauce, breakfast potatoes.\n✦Smoked salmon 2,000/-\n✦ Eggs Florentine 1,100/-\n✦ Bacon 1,500/-",
-              "prices": []
+              "description": "✦Smoked salmon 2,000/-\n✦ Eggs Florentine 1,100/-\n✦ Bacon 1,500/-",
+              "prices": [],
+              "sourceDescription": "Poached eggs, toasted brioche, hollandaise sauce, breakfast potatoes.\n✦Smoked salmon 2,000/-\n✦ Eggs Florentine 1,100/-\n✦ Bacon 1,500/-",
+              "ingredients": "Poached eggs, toasted brioche, hollandaise sauce, breakfast potatoes.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "breakfast-all-day-breakfast-004",
@@ -140,23 +195,38 @@
               "description": "Served with bacon, sausage, brown, white or sour dough toast, Spinach, mushroom, tomato, onions, pepper, fresh herbs",
               "prices": [
                 "1,500/-"
-              ]
+              ],
+              "sourceDescription": "Served with bacon, sausage, brown, white or sour dough toast, Spinach, mushroom, tomato, onions, pepper, fresh herbs",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "breakfast-all-day-breakfast-005",
               "name": "American-Style Pancakes",
-              "description": "Berry compote or syrup, vanilla whipped cream",
+              "description": "",
               "prices": [
                 "1,000/-"
-              ]
+              ],
+              "sourceDescription": "Berry compote or syrup, vanilla whipped cream",
+              "ingredients": "Berry compote or syrup, vanilla whipped cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "breakfast-all-day-breakfast-006",
               "name": "Breakfast Wrap",
-              "description": "Zucchini, cheddar cheese, carrots, onions, scrambled eggs",
+              "description": "",
               "prices": [
                 "950/-"
-              ]
+              ],
+              "sourceDescription": "Zucchini, cheddar cheese, carrots, onions, scrambled eggs",
+              "ingredients": "Zucchini, cheddar cheese, carrots, onions, scrambled eggs",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         }
@@ -178,7 +248,12 @@
               "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-soups-starters-002",
@@ -186,7 +261,12 @@
               "description": "Coating choices: Honey mustard, BBQ, teriyaki, honey glazed with sesame seeds or plain.",
               "prices": [
                 "1,400/-"
-              ]
+              ],
+              "sourceDescription": "Coating choices: Honey mustard, BBQ, teriyaki, honey glazed with sesame seeds or plain.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-soups-starters-003",
@@ -194,7 +274,12 @@
               "description": "",
               "prices": [
                 "1,200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -208,15 +293,25 @@
               "description": "Topped with rocket & cherry tomatoes",
               "prices": [
                 "2,500/-"
-              ]
+              ],
+              "sourceDescription": "Topped with rocket & cherry tomatoes",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-002",
               "name": "Cobb Salad",
-              "description": "Chicken, bacon, avocado, egg, tomatoes, blue cheese",
+              "description": "",
               "prices": [
                 "1,800/-"
-              ]
+              ],
+              "sourceDescription": "Chicken, bacon, avocado, egg, tomatoes, blue cheese",
+              "ingredients": "Chicken, bacon, avocado, egg, tomatoes, blue cheese",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-003",
@@ -224,23 +319,38 @@
               "description": "Sautéed beef fillet in a mixed green salad served with a chilli-kaffir lime dressing",
               "prices": [
                 "1,350/-"
-              ]
+              ],
+              "sourceDescription": "Sautéed beef fillet in a mixed green salad served with a chilli-kaffir lime dressing",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-004",
               "name": "Chicken Couscous Salad",
-              "description": "Couscous, mixed salad, cucumber, tomatoes, raisins, onion, coriander, black olives, lemon, green chilli",
+              "description": "",
               "prices": [
                 "1,300/-"
-              ]
+              ],
+              "sourceDescription": "Couscous, mixed salad, cucumber, tomatoes, raisins, onion, coriander, black olives, lemon, green chilli",
+              "ingredients": "Couscous, mixed salad, cucumber, tomatoes, raisins, onion, coriander, black olives, lemon, green chilli",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-005",
               "name": "Chicken Caesar Salad",
-              "description": "Romaine lettuce, anchovies, parmesan cheese, croutons, classic Caesar dressing",
+              "description": "",
               "prices": [
                 "1,500/-"
-              ]
+              ],
+              "sourceDescription": "Romaine lettuce, anchovies, parmesan cheese, croutons, classic Caesar dressing",
+              "ingredients": "Romaine lettuce, anchovies, parmesan cheese, croutons, classic Caesar dressing",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-006",
@@ -248,7 +358,12 @@
               "description": "",
               "prices": [
                 "1,600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-salads-007",
@@ -256,7 +371,12 @@
               "description": "Mixed green salad, cherry tomatoes, onions with a mustard dressing.",
               "prices": [
                 "1,400/-"
-              ]
+              ],
+              "sourceDescription": "Mixed green salad, cherry tomatoes, onions with a mustard dressing.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -270,15 +390,25 @@
               "description": "Toasted panini with choice of side salad or chips",
               "prices": [
                 "1,000/-"
-              ]
+              ],
+              "sourceDescription": "Toasted panini with choice of side salad or chips",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-vegetarian-002",
               "name": "Mixed Bean Quesadilla",
-              "description": "Mixed beans, sweet corn, zucchini, carrots, sour cream, guacamole, coriander, salsa",
+              "description": "",
               "prices": [
                 "1,200/-"
-              ]
+              ],
+              "sourceDescription": "Mixed beans, sweet corn, zucchini, carrots, sour cream, guacamole, coriander, salsa",
+              "ingredients": "Mixed beans, sweet corn, zucchini, carrots, sour cream, guacamole, coriander, salsa",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-vegetarian-003",
@@ -286,15 +416,25 @@
               "description": "Black pepper tofu with steamed rice and sauteéd spinach.",
               "prices": [
                 "1,200/-"
-              ]
+              ],
+              "sourceDescription": "Black pepper tofu with steamed rice and sauteéd spinach.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-vegetarian-004",
               "name": "Chickpea & Quinoa Burger",
-              "description": "Onion, coriander, mash avocado & tahini sauce. Served with a side salad or chips",
+              "description": "Served with a side salad or chips",
               "prices": [
                 "1,300/-"
-              ]
+              ],
+              "sourceDescription": "Onion, coriander, mash avocado & tahini sauce. Served with a side salad or chips",
+              "ingredients": "Onion, coriander, mash avocado & tahini sauce.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -308,7 +448,12 @@
               "description": "Cooked al dente with garlic, basil, chillies, olive oil and topped with parmesan cheese",
               "prices": [
                 "1,100/-"
-              ]
+              ],
+              "sourceDescription": "Cooked al dente with garlic, basil, chillies, olive oil and topped with parmesan cheese",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-pasta-002",
@@ -316,7 +461,12 @@
               "description": "Fresh ravioli filled with roasted butternut squash\nwith Ricotta cheese topped with butter sage sauce.",
               "prices": [
                 "1,800/-"
-              ]
+              ],
+              "sourceDescription": "Fresh ravioli filled with roasted butternut squash\nwith Ricotta cheese topped with butter sage sauce.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-pasta-003",
@@ -324,7 +474,12 @@
               "description": "Cooked al dente with pan fried chicken, artichokes and mushrooms in a creamy sauce with parmesan cheese",
               "prices": [
                 "1,850/-"
-              ]
+              ],
+              "sourceDescription": "Cooked al dente with pan fried chicken, artichokes and mushrooms in a creamy sauce with parmesan cheese",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -338,7 +493,12 @@
               "description": "Medium unless otherwise requested\nServed with chips and a choice of béarnaise or pepper sauce. (200g raw)",
               "prices": [
                 "2,500/-"
-              ]
+              ],
+              "sourceDescription": "Medium unless otherwise requested\nServed with chips and a choice of béarnaise or pepper sauce. (200g raw)",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-the-steaks-002",
@@ -346,7 +506,12 @@
               "description": "Chilli, tomato & onion-sautéed beef served with ugali & spinach",
               "prices": [
                 "2,000/-"
-              ]
+              ],
+              "sourceDescription": "Chilli, tomato & onion-sautéed beef served with ugali & spinach",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -357,18 +522,28 @@
             {
               "id": "lunch-beef-burgers-001",
               "name": "The Burger",
-              "description": "200g patty, white onion, lettuce, tomato slices, home-made sesame bun, mayonnaise, chips",
+              "description": "",
               "prices": [
                 "1,300/-"
-              ]
+              ],
+              "sourceDescription": "200g patty, white onion, lettuce, tomato slices, home-made sesame bun, mayonnaise, chips",
+              "ingredients": "200g patty, white onion, lettuce, tomato slices, home-made sesame bun, mayonnaise, chips",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-beef-burgers-002",
               "name": "Bacon & Cheese Burger",
-              "description": "Bacon, cheddar cheese on 200g patty, white onion, tomato slices, home-made sesame bun, chips",
+              "description": "",
               "prices": [
                 "1,700/-"
-              ]
+              ],
+              "sourceDescription": "Bacon, cheddar cheese on 200g patty, white onion, tomato slices, home-made sesame bun, chips",
+              "ingredients": "Bacon, cheddar cheese on 200g patty, white onion, tomato slices, home-made sesame bun, chips",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -379,16 +554,26 @@
             {
               "id": "lunch-poultry-001",
               "name": "The Chicken Burger",
-              "description": "Deep-fried, buttermilk-battered chicken, homemade sesame bun, Russian mayonnaise, tomato, red cabbage coleslaw, chips",
+              "description": "",
               "prices": [
                 "1,600/-"
-              ]
+              ],
+              "sourceDescription": "Deep-fried, buttermilk-battered chicken, homemade sesame bun, Russian mayonnaise, tomato, red cabbage coleslaw, chips",
+              "ingredients": "Deep-fried, buttermilk-battered chicken, homemade sesame bun, Russian mayonnaise, tomato, red cabbage coleslaw, chips",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-poultry-002",
               "name": "Chicken nugget tempura & chips",
               "description": "",
-              "prices": []
+              "prices": [],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-poultry-003",
@@ -396,7 +581,12 @@
               "description": "Chicken, tomato, aged beef bacon and lettuce with chips or salad",
               "prices": [
                 "1,600/-"
-              ]
+              ],
+              "sourceDescription": "Chicken, tomato, aged beef bacon and lettuce with chips or salad",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-poultry-004",
@@ -404,7 +594,12 @@
               "description": "Served with chips, steamed vegetables and mushroom sauce",
               "prices": [
                 "1,700/-"
-              ]
+              ],
+              "sourceDescription": "Served with chips, steamed vegetables and mushroom sauce",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -415,10 +610,15 @@
             {
               "id": "lunch-pork-001",
               "name": "Pulled Pork Sandwich",
-              "description": "Pork, home-made barbecue sauce, potato bun, coleslaw, chips",
+              "description": "",
               "prices": [
                 "1,600/-"
-              ]
+              ],
+              "sourceDescription": "Pork, home-made barbecue sauce, potato bun, coleslaw, chips",
+              "ingredients": "Pork, home-made barbecue sauce, potato bun, coleslaw, chips",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -429,10 +629,15 @@
             {
               "id": "lunch-fish-001",
               "name": "Pan-fried Fish Piccata",
-              "description": "Seasonal fish fillet, lightly dusted in herbed flour, parsley potatoes, butter-lemon caper sauce",
+              "description": "",
               "prices": [
                 "2,400/-"
-              ]
+              ],
+              "sourceDescription": "Seasonal fish fillet, lightly dusted in herbed flour, parsley potatoes, butter-lemon caper sauce",
+              "ingredients": "Seasonal fish fillet, lightly dusted in herbed flour, parsley potatoes, butter-lemon caper sauce",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-fish-002",
@@ -440,7 +645,12 @@
               "description": "Battered white fish served, chips, salad, tartar sauce",
               "prices": [
                 "2,700/-"
-              ]
+              ],
+              "sourceDescription": "Battered white fish served, chips, salad, tartar sauce",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-fish-003",
@@ -448,7 +658,12 @@
               "description": "",
               "prices": [
                 "1,500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-fish-004",
@@ -456,7 +671,12 @@
               "description": "Norwegian salmon fillet grilled or teriyaki sauce served with grilled broccoli and crispy potatoes.",
               "prices": [
                 "3,700/-"
-              ]
+              ],
+              "sourceDescription": "Norwegian salmon fillet grilled or teriyaki sauce served with grilled broccoli and crispy potatoes.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -470,7 +690,12 @@
               "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-kiddies-menu-up-to-12-002",
@@ -478,7 +703,12 @@
               "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-kiddies-menu-up-to-12-003",
@@ -486,7 +716,12 @@
               "description": "",
               "prices": [
                 "1,200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-kiddies-menu-up-to-12-004",
@@ -494,7 +729,12 @@
               "description": "",
               "prices": [
                 "1,000/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -508,7 +748,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-002",
@@ -516,7 +761,12 @@
               "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-003",
@@ -524,7 +774,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-004",
@@ -532,7 +787,12 @@
               "description": "brown, white or sour dough toast",
               "prices": [
                 "150/-"
-              ]
+              ],
+              "sourceDescription": "brown, white or sour dough toast",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-005",
@@ -540,7 +800,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-006",
@@ -548,7 +813,12 @@
               "description": "",
               "prices": [
                 "120/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-007",
@@ -556,7 +826,12 @@
               "description": "",
               "prices": [
                 "100/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-008",
@@ -564,7 +839,12 @@
               "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-009",
@@ -572,7 +852,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-010",
@@ -580,7 +865,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-011",
@@ -588,7 +878,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-012",
@@ -596,7 +891,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-013",
@@ -604,7 +904,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-014",
@@ -612,7 +917,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-015",
@@ -620,7 +930,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-016",
@@ -628,7 +943,12 @@
               "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-017",
@@ -636,7 +956,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-018",
@@ -644,7 +969,12 @@
               "description": "",
               "prices": [
                 "150/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-019",
@@ -652,7 +982,12 @@
               "description": "",
               "prices": [
                 "100/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-side-dishes-020",
@@ -660,7 +995,12 @@
               "description": "Minced meat, onions, chili and cumin. (4pcs)",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Minced meat, onions, chili and cumin. (4pcs)",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -674,7 +1014,12 @@
               "description": "Home-made vanilla ice cream or whipped cream",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "Home-made vanilla ice cream or whipped cream",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-002",
@@ -682,7 +1027,12 @@
               "description": "Home-made crème Anglaise",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "Home-made crème Anglaise",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-003",
@@ -690,7 +1040,12 @@
               "description": "Baked vanilla custard with “burnt”, caramelized sugar topping",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Baked vanilla custard with “burnt”, caramelized sugar topping",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-004",
@@ -698,7 +1053,12 @@
               "description": "Served with home-made vanilla ice-cream or whipped cream",
               "prices": [
                 "950/-"
-              ]
+              ],
+              "sourceDescription": "Served with home-made vanilla ice-cream or whipped cream",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-005",
@@ -706,7 +1066,12 @@
               "description": "",
               "prices": [
                 "850/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-006",
@@ -714,7 +1079,12 @@
               "description": "Cream-cheese frosting",
               "prices": [
                 "850/-"
-              ]
+              ],
+              "sourceDescription": "Cream-cheese frosting",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-007",
@@ -722,7 +1092,12 @@
               "description": "Rich chocolate cake with home-made vanilla ice cream",
               "prices": [
                 "950/-"
-              ]
+              ],
+              "sourceDescription": "Rich chocolate cake with home-made vanilla ice cream",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "lunch-desserts-008",
@@ -730,7 +1105,12 @@
               "description": "1 scoop 350/-\n3 sccops 750/-",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "1 scoop 350/-\n3 sccops 750/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         }
@@ -752,7 +1132,12 @@
               "description": "",
               "prices": [
                 "250/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-002",
@@ -760,23 +1145,38 @@
               "description": "Chai tea concentrate with extracted tea frothed milk dusted with cinnamon",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Chai tea concentrate with extracted tea frothed milk dusted with cinnamon",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-003",
               "name": "Earl Grey",
-              "description": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers & bergamot oil",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers & bergamot oil",
+              "ingredients": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers & bergamot oil",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-004",
               "name": "Liquorice & Vanilla",
-              "description": "Sri Lanka black tea, liquorice root & natural vanilla",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Sri Lanka black tea, liquorice root & natural vanilla",
+              "ingredients": "Sri Lanka black tea, liquorice root & natural vanilla",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-005",
@@ -784,7 +1184,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-006",
@@ -792,7 +1197,12 @@
               "description": "",
               "prices": [
                 "550/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-007",
@@ -800,7 +1210,12 @@
               "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-008",
@@ -808,7 +1223,12 @@
               "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-009",
@@ -816,23 +1236,38 @@
               "description": "Loose leaf Chinese jasmine",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Loose leaf Chinese jasmine",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-010",
               "name": "Apple Pie Tea Blend",
-              "description": "Chinese green tea, apple pieces, cloves, cinnamon & natural flavor",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Chinese green tea, apple pieces, cloves, cinnamon & natural flavor",
+              "ingredients": "Chinese green tea, apple pieces, cloves, cinnamon & natural flavor",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-011",
               "name": "Mango-pineapple-passion green tea",
-              "description": "Chinese jasmine green tea, pineapple & mango pieces, passion fruit",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Chinese jasmine green tea, pineapple & mango pieces, passion fruit",
+              "ingredients": "Chinese jasmine green tea, pineapple & mango pieces, passion fruit",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-012",
@@ -840,7 +1275,12 @@
               "description": "Black tea, passion juice, lime juice (served cold)",
               "prices": [
                 "250/-"
-              ]
+              ],
+              "sourceDescription": "Black tea, passion juice, lime juice (served cold)",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-013",
@@ -848,7 +1288,12 @@
               "description": "Ginger, lime, passion juice, honey (served cold)",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "Ginger, lime, passion juice, honey (served cold)",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-014",
@@ -856,7 +1301,12 @@
               "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-015",
@@ -864,7 +1314,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-016",
@@ -872,7 +1327,12 @@
               "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-teas-017",
@@ -880,7 +1340,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -891,50 +1356,80 @@
             {
               "id": "drinks-herbal-teas-tisanes-001",
               "name": "Summer Berry",
-              "description": "Hibiscus petals, rose petals, apple peel, rosehip, natural flavor",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Hibiscus petals, rose petals, apple peel, rosehip, natural flavor",
+              "ingredients": "Hibiscus petals, rose petals, apple peel, rosehip, natural flavor",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-002",
               "name": "Butterscotch Rooibos",
-              "description": "Rooibos, liquorice, cinnamon, fenugreek, natural flavoring",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Rooibos, liquorice, cinnamon, fenugreek, natural flavoring",
+              "ingredients": "Rooibos, liquorice, cinnamon, fenugreek, natural flavoring",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-003",
               "name": "Chocolate & Chilli",
-              "description": "Chilli seeds, cocoa shells, natural chocolate",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Chilli seeds, cocoa shells, natural chocolate",
+              "ingredients": "Chilli seeds, cocoa shells, natural chocolate",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-004",
               "name": "Lemon & Ginger",
-              "description": "Hibiscus flowers, apple peel, lemon peel, lemongrass, ginger",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Hibiscus flowers, apple peel, lemon peel, lemongrass, ginger",
+              "ingredients": "Hibiscus flowers, apple peel, lemon peel, lemongrass, ginger",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-005",
               "name": "Rose & Vanilla",
-              "description": "Rose petals, natural vanilla",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Rose petals, natural vanilla",
+              "ingredients": "Rose petals, natural vanilla",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-006",
               "name": "Minty Blend",
-              "description": "Peppermint, fennel",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Peppermint, fennel",
+              "ingredients": "Peppermint, fennel",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-herbal-teas-tisanes-007",
@@ -942,7 +1437,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -953,42 +1453,67 @@
             {
               "id": "drinks-special-iced-hebal-teas-001",
               "name": "Earl Grey Iced",
-              "description": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers and bergamot oil.",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers and bergamot oil.",
+              "ingredients": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers and bergamot oil.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-special-iced-hebal-teas-002",
               "name": "Butterscotch Rooibos Iced",
-              "description": "Rooibos, liquorice, cinnamon, fenugreek and natural flavoring",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Rooibos, liquorice, cinnamon, fenugreek and natural flavoring",
+              "ingredients": "Rooibos, liquorice, cinnamon, fenugreek and natural flavoring",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-special-iced-hebal-teas-003",
               "name": "Chocolate & Chili Iced",
-              "description": "Chili seeds, cocoa shells and natural chocolate",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Chili seeds, cocoa shells and natural chocolate",
+              "ingredients": "Chili seeds, cocoa shells and natural chocolate",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-special-iced-hebal-teas-004",
               "name": "Mint Blend Iced",
-              "description": "Pepper mint & fennel",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Pepper mint & fennel",
+              "ingredients": "Pepper mint & fennel",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-special-iced-hebal-teas-005",
               "name": "Troopicooler Tea Iced",
-              "description": "Lemon Grass, Rose Petals, Hibiscus petal, Apple peel and natural flavoring",
+              "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "Lemon Grass, Rose Petals, Hibiscus petal, Apple peel and natural flavoring",
+              "ingredients": "Lemon Grass, Rose Petals, Hibiscus petal, Apple peel and natural flavoring",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1002,7 +1527,12 @@
               "description": "Single shot of Espresso",
               "prices": [
                 "250/-"
-              ]
+              ],
+              "sourceDescription": "Single shot of Espresso",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-002",
@@ -1010,23 +1540,38 @@
               "description": "Double shot of Espresso",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Double shot of Espresso",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-003",
               "name": "Single Cappuccino Con Panna",
-              "description": "One third espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "One third espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "ingredients": "One third espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-004",
               "name": "Double Cappuccino Con Panna",
-              "description": "Double espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Double espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "ingredients": "Double espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-005",
@@ -1034,31 +1579,51 @@
               "description": "double shot of espresso and a scoop of vanilla ice cream",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "double shot of espresso and a scoop of vanilla ice cream",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-006",
               "name": "Single Cappuccino",
-              "description": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "ingredients": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-007",
               "name": "Double Cappuccino",
-              "description": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "ingredients": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-008",
               "name": "Bailey’s Cappuccino",
-              "description": "Single Bailey’s Cream, steamed milk & milk froth",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Single Bailey’s Cream, steamed milk & milk froth",
+              "ingredients": "Single Bailey’s Cream, steamed milk & milk froth",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-009",
@@ -1066,103 +1631,168 @@
               "description": "Cappuccino with shot of either hazelnut or caramel syrup",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "Cappuccino with shot of either hazelnut or caramel syrup",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-010",
               "name": "Café Mocha",
-              "description": "Espresso, chocolate syrup & steamed milk",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Espresso, chocolate syrup & steamed milk",
+              "ingredients": "Espresso, chocolate syrup & steamed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-011",
               "name": "Mint Mocha",
-              "description": "Espresso, chocolate, mint syrup & steamed milk",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Espresso, chocolate, mint syrup & steamed milk",
+              "ingredients": "Espresso, chocolate, mint syrup & steamed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-012",
               "name": "Amaretto Mocha",
-              "description": "Chocolate syrup, single espresso, Amaretto shot & whipped cream",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Chocolate syrup, single espresso, Amaretto shot & whipped cream",
+              "ingredients": "Chocolate syrup, single espresso, Amaretto shot & whipped cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-013",
               "name": "Single Café Latte",
-              "description": "Single espresso, steamed milk",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Single espresso, steamed milk",
+              "ingredients": "Single espresso, steamed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-014",
               "name": "Double café latte",
-              "description": "Double espresso with frothed milk",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Double espresso with frothed milk",
+              "ingredients": "Double espresso with frothed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-015",
               "name": "Vanilla Latte",
-              "description": "Espresso vanilla syrup, steamed milk",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Espresso vanilla syrup, steamed milk",
+              "ingredients": "Espresso vanilla syrup, steamed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-016",
               "name": "Kahawa Spiced Latte",
-              "description": "Single espresso, frothed milk, cinnamon & kahawa concentrate",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Single espresso, frothed milk, cinnamon & kahawa concentrate",
+              "ingredients": "Single espresso, frothed milk, cinnamon & kahawa concentrate",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-017",
               "name": "Café au lait",
-              "description": "Filter coffee, frothed milk",
+              "description": "",
               "prices": [
                 "250/-"
-              ]
+              ],
+              "sourceDescription": "Filter coffee, frothed milk",
+              "ingredients": "Filter coffee, frothed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-018",
               "name": "Irish coffee",
-              "description": "Coffee, whiskey, brown sugar, whipped cream",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Coffee, whiskey, brown sugar, whipped cream",
+              "ingredients": "Coffee, whiskey, brown sugar, whipped cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-019",
               "name": "Americano",
-              "description": "Single espresso, hot water",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Single espresso, hot water",
+              "ingredients": "Single espresso, hot water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-020",
               "name": "Americano double",
-              "description": "Double espresso, hot water",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Double espresso, hot water",
+              "ingredients": "Double espresso, hot water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-021",
               "name": "Macchiato",
-              "description": "Single espresso, frothed milk",
+              "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Single espresso, frothed milk",
+              "ingredients": "Single espresso, frothed milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-022",
@@ -1170,7 +1800,12 @@
               "description": "Choice of hazel, caramel, vanilla or mint",
               "prices": [
                 "150/-"
-              ]
+              ],
+              "sourceDescription": "Choice of hazel, caramel, vanilla or mint",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-coffee-023",
@@ -1178,7 +1813,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1192,7 +1832,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-002",
@@ -1200,7 +1845,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-003",
@@ -1208,7 +1858,12 @@
               "description": "",
               "prices": [
                 "250/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-004",
@@ -1216,7 +1871,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-005",
@@ -1224,7 +1884,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-006",
@@ -1232,7 +1897,12 @@
               "description": "",
               "prices": [
                 "100/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-soft-drinks-007",
@@ -1240,7 +1910,12 @@
               "description": "",
               "prices": [
                 "200/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1254,87 +1929,142 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-002",
               "name": "Espresso shake",
-              "description": "Vanilla ice cream, espresso and milk",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla ice cream, espresso and milk",
+              "ingredients": "Vanilla ice cream, espresso and milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-003",
               "name": "Amarula shake",
-              "description": "Vanilla ice cream, a shot of amarula cream.",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla ice cream, a shot of amarula cream.",
+              "ingredients": "Vanilla ice cream, a shot of amarula cream.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-004",
               "name": "Cookies & Cream",
-              "description": "Home-made chocolate cookies, milk and vanilla ice-cream",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Home-made chocolate cookies, milk and vanilla ice-cream",
+              "ingredients": "Home-made chocolate cookies, milk and vanilla ice-cream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-005",
               "name": "Blueberry shake",
-              "description": "Vanilla ice cream, Blueberries & fresh milk",
+              "description": "",
               "prices": [
                 "900/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla ice cream, Blueberries & fresh milk",
+              "ingredients": "Vanilla ice cream, Blueberries & fresh milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-006",
               "name": "Mocha shake",
-              "description": "Vanilla ice cream, chocolate sauce, espresso and milk",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla ice cream, chocolate sauce, espresso and milk",
+              "ingredients": "Vanilla ice cream, chocolate sauce, espresso and milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-007",
               "name": "Banana shake",
-              "description": "Banana, vanilla icecream and milk.",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Banana, vanilla icecream and milk.",
+              "ingredients": "Banana, vanilla icecream and milk.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-008",
               "name": "Mango shake",
-              "description": "Mango juice and vanilla icecream",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Mango juice and vanilla icecream",
+              "ingredients": "Mango juice and vanilla icecream",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-009",
               "name": "Chocolate",
-              "description": "Chocolate ice cream & Fresh milk",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Chocolate ice cream & Fresh milk",
+              "ingredients": "Chocolate ice cream & Fresh milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-010",
               "name": "Vanilla",
-              "description": "Vanilla ice cream & fresh milk",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla ice cream & fresh milk",
+              "ingredients": "Vanilla ice cream & fresh milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-milk-milkshakes-011",
               "name": "Strawberry",
-              "description": "Strawberry ice cream and Fresh milk",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Strawberry ice cream and Fresh milk",
+              "ingredients": "Strawberry ice cream and Fresh milk",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1345,98 +2075,158 @@
             {
               "id": "drinks-smoothies-001",
               "name": "Strawberry",
-              "description": "strawberry fruits and vanilla yoghurt",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "strawberry fruits and vanilla yoghurt",
+              "ingredients": "strawberry fruits and vanilla yoghurt",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-002",
               "name": "Green Island",
-              "description": "Mango, avocado, banana & spinach",
+              "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "Mango, avocado, banana & spinach",
+              "ingredients": "Mango, avocado, banana & spinach",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-003",
               "name": "Tropical Bliss",
-              "description": "Pineapple, mango, banana & orange",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Pineapple, mango, banana & orange",
+              "ingredients": "Pineapple, mango, banana & orange",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-004",
               "name": "Mixed Berry",
-              "description": "Vanilla yoghurt, mixed berries fruits",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, mixed berries fruits",
+              "ingredients": "Vanilla yoghurt, mixed berries fruits",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-005",
               "name": "Strawberry –Ginger",
-              "description": "Vanilla yoghurt, Strawberries fruits, ginger powder",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, Strawberries fruits, ginger powder",
+              "ingredients": "Vanilla yoghurt, Strawberries fruits, ginger powder",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-006",
               "name": "Mango-Kiwi",
-              "description": "Vanilla yoghurt, mango juice and kiwi fruit",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, mango juice and kiwi fruit",
+              "ingredients": "Vanilla yoghurt, mango juice and kiwi fruit",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-007",
               "name": "Banana",
-              "description": "Vanilla yoghurt, banana fruit",
+              "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, banana fruit",
+              "ingredients": "Vanilla yoghurt, banana fruit",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-008",
               "name": "Mango",
-              "description": "Vanilla yoghurt, mango fruit",
+              "description": "",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, mango fruit",
+              "ingredients": "Vanilla yoghurt, mango fruit",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-009",
               "name": "Tropical",
-              "description": "Vanilla yoghurt, strawberries, banana, mango",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Vanilla yoghurt, strawberries, banana, mango",
+              "ingredients": "Vanilla yoghurt, strawberries, banana, mango",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-010",
               "name": "Red Berry & Celery",
-              "description": "Celery sticks\nBanana\nRed apple\nStrawberries\nMint leaves\nMango juice",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Celery sticks\nBanana\nRed apple\nStrawberries\nMint leaves\nMango juice",
+              "ingredients": "Celery sticks\nBanana\nRed apple\nStrawberries\nMint leaves\nMango juice",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-011",
               "name": "Red Berry Chia",
-              "description": "Chia seeds\nStrawberries\nBanana\nRed apple\nMango juice",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Chia seeds\nStrawberries\nBanana\nRed apple\nMango juice",
+              "ingredients": "Chia seeds\nStrawberries\nBanana\nRed apple\nMango juice",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-smoothies-012",
               "name": "Blueberry smoothie",
-              "description": "Fresh blueberries with vanilla yoghurt",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Fresh blueberries with vanilla yoghurt",
+              "ingredients": "Fresh blueberries with vanilla yoghurt",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1450,7 +2240,12 @@
               "description": "Choice of apple, mango, passion, tree tomato or mixed cocktail",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Choice of apple, mango, passion, tree tomato or mixed cocktail",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-fresh-fruit-juices-002",
@@ -1458,7 +2253,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-fresh-fruit-juices-003",
@@ -1466,7 +2266,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-fresh-fruit-juices-004",
@@ -1474,7 +2279,12 @@
               "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-fresh-fruit-juices-005",
@@ -1482,7 +2292,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-fresh-fruit-juices-006",
@@ -1490,7 +2305,12 @@
               "description": "",
               "prices": [
                 "500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1501,42 +2321,67 @@
             {
               "id": "drinks-mocktails-001",
               "name": "Clarity",
-              "description": "Apple juice & ginger ale",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Apple juice & ginger ale",
+              "ingredients": "Apple juice & ginger ale",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-mocktails-002",
               "name": "Shirley Temple",
-              "description": "Fresh lime juice, grenadine syrup & sprite",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Fresh lime juice, grenadine syrup & sprite",
+              "ingredients": "Fresh lime juice, grenadine syrup & sprite",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-mocktails-003",
               "name": "Virgin Mary",
-              "description": "Tomato juice, Worcestershire sauce, horseradish, Tabasco",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Tomato juice, Worcestershire sauce, horseradish, Tabasco",
+              "ingredients": "Tomato juice, Worcestershire sauce, horseradish, Tabasco",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-mocktails-004",
               "name": "Limeade",
-              "description": "Lime juice & soda water",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Lime juice & soda water",
+              "ingredients": "Lime juice & soda water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-mocktails-005",
               "name": "Virgin Mojito",
-              "description": "Lime juice, mint leaves & soda water",
+              "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Lime juice, mint leaves & soda water",
+              "ingredients": "Lime juice, mint leaves & soda water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1550,7 +2395,12 @@
               "description": "Passion juice, simple syrup blend with ice",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "Passion juice, simple syrup blend with ice",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-frappes-002",
@@ -1558,7 +2408,12 @@
               "description": "Mango juice, simple syrup blend with ice",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "Mango juice, simple syrup blend with ice",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-frappes-003",
@@ -1566,7 +2421,12 @@
               "description": "Espresso, blend with ice",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "Espresso, blend with ice",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "drinks-frappes-004",
@@ -1574,7 +2434,12 @@
               "description": "Espresso, milk blend with ice",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Espresso, milk blend with ice",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         }
@@ -1593,122 +2458,197 @@
             {
               "id": "alcoholicbeverages-cocktails-001",
               "name": "Sangria",
-              "description": "Spanish red wine, orange juice, brandy, fresh fruit",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Spanish red wine, orange juice, brandy, fresh fruit",
+              "ingredients": "Spanish red wine, orange juice, brandy, fresh fruit",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-002",
               "name": "Pimms cocktail",
-              "description": "Pimms No. 1, gingerale, soda water",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Pimms No. 1, gingerale, soda water",
+              "ingredients": "Pimms No. 1, gingerale, soda water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-003",
               "name": "Mojito",
-              "description": "Double white rum, lime, simple syrup, mint leaves, soda water",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Double white rum, lime, simple syrup, mint leaves, soda water",
+              "ingredients": "Double white rum, lime, simple syrup, mint leaves, soda water",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-004",
               "name": "Margarita",
-              "description": "Triple sec, tequila, fresh lime juice blended with ice",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Triple sec, tequila, fresh lime juice blended with ice",
+              "ingredients": "Triple sec, tequila, fresh lime juice blended with ice",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-005",
               "name": "Classic martini",
-              "description": "Single vodka or gin, on the rocks or shaken, dry Vermouth",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Single vodka or gin, on the rocks or shaken, dry Vermouth",
+              "ingredients": "Single vodka or gin, on the rocks or shaken, dry Vermouth",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-006",
               "name": "Bloody Mary",
-              "description": "Vodka, Worcestershire sauce, horseradish, Tabasco",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Vodka, Worcestershire sauce, horseradish, Tabasco",
+              "ingredients": "Vodka, Worcestershire sauce, horseradish, Tabasco",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-007",
               "name": "Mimosa",
-              "description": "Orange juice, sparkling wine",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Orange juice, sparkling wine",
+              "ingredients": "Orange juice, sparkling wine",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-008",
               "name": "Caipirina",
-              "description": "Vodka, lime juice, brown sugar, honey",
+              "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "Vodka, lime juice, brown sugar, honey",
+              "ingredients": "Vodka, lime juice, brown sugar, honey",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-009",
               "name": "Moscow Mule",
-              "description": "Vodka, lime juice, sugar syrup, ginger beer",
+              "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Vodka, lime juice, sugar syrup, ginger beer",
+              "ingredients": "Vodka, lime juice, sugar syrup, ginger beer",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-010",
               "name": "Tequila sunrise",
-              "description": "Tequila, orange juice, grenadine syrup",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Tequila, orange juice, grenadine syrup",
+              "ingredients": "Tequila, orange juice, grenadine syrup",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-011",
               "name": "Passion Mojito",
-              "description": "White rum, lime, simple syrup, mint, passion juice",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "White rum, lime, simple syrup, mint, passion juice",
+              "ingredients": "White rum, lime, simple syrup, mint, passion juice",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-012",
               "name": "Sweet Manhattan",
-              "description": "Bourbon whisky, Martini Rosso, garnish with lemon twist",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Bourbon whisky, Martini Rosso, garnish with lemon twist",
+              "ingredients": "Bourbon whisky, Martini Rosso, garnish with lemon twist",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-013",
               "name": "Amanyara Mojito",
-              "description": "White rum, lime juice, simple syrup, mint leaves and prosecco",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "White rum, lime juice, simple syrup, mint leaves and prosecco",
+              "ingredients": "White rum, lime juice, simple syrup, mint leaves and prosecco",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-014",
               "name": "Pomegranate Margartia",
-              "description": "Tequila, pomegranate juice, lime juice and simple syrup.",
+              "description": "",
               "prices": [
                 "800/-"
-              ]
+              ],
+              "sourceDescription": "Tequila, pomegranate juice, lime juice and simple syrup.",
+              "ingredients": "Tequila, pomegranate juice, lime juice and simple syrup.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cocktails-015",
               "name": "Royal tea",
-              "description": "Gin, earl grey tea, lime juice & simple syrup.",
+              "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "Gin, earl grey tea, lime juice & simple syrup.",
+              "ingredients": "Gin, earl grey tea, lime juice & simple syrup.",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1722,7 +2662,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-002",
@@ -1730,7 +2675,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-003",
@@ -1738,7 +2688,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-004",
@@ -1746,7 +2701,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-005",
@@ -1754,7 +2714,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-006",
@@ -1762,7 +2727,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-007",
@@ -1770,7 +2740,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-008",
@@ -1778,7 +2753,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-009",
@@ -1786,7 +2766,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-010",
@@ -1794,7 +2779,12 @@
               "description": "per tot",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-aperitifs-011",
@@ -1802,7 +2792,12 @@
               "description": "per tot",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1816,7 +2811,12 @@
               "description": "per tot",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cognacs-brandy-002",
@@ -1824,7 +2824,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-cognacs-brandy-003",
@@ -1832,7 +2837,12 @@
               "description": "per tot",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1846,7 +2856,12 @@
               "description": "per tot",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-002",
@@ -1854,7 +2869,12 @@
               "description": "per tot",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-003",
@@ -1862,7 +2882,12 @@
               "description": "per tot",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-004",
@@ -1870,7 +2895,12 @@
               "description": "per tot",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-005",
@@ -1878,7 +2908,12 @@
               "description": "per tot",
               "prices": [
                 "850/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-006",
@@ -1886,7 +2921,12 @@
               "description": "per tot",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-007",
@@ -1894,7 +2934,12 @@
               "description": "per tot",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-008",
@@ -1902,7 +2947,12 @@
               "description": "per tot",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-009",
@@ -1910,7 +2960,12 @@
               "description": "per tot",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-010",
@@ -1918,7 +2973,12 @@
               "description": "per tot",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-011",
@@ -1926,7 +2986,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-012",
@@ -1934,7 +2999,12 @@
               "description": "per tot",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-013",
@@ -1942,7 +3012,12 @@
               "description": "per tot",
               "prices": [
                 "550/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-014",
@@ -1950,7 +3025,12 @@
               "description": "",
               "prices": [
                 "700/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-whiskies-015",
@@ -1958,7 +3038,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -1972,7 +3057,12 @@
               "description": "per tot",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-002",
@@ -1980,7 +3070,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-003",
@@ -1988,7 +3083,12 @@
               "description": "per tot",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-004",
@@ -1996,7 +3096,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-005",
@@ -2004,7 +3109,12 @@
               "description": "per tot",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-006",
@@ -2012,7 +3122,12 @@
               "description": "per tot",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-vodka-007",
@@ -2020,7 +3135,12 @@
               "description": "per tot",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "per tot",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2034,7 +3154,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-gin-002",
@@ -2042,7 +3167,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-gin-003",
@@ -2050,7 +3180,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-gin-004",
@@ -2058,7 +3193,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2072,7 +3212,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-002",
@@ -2080,7 +3225,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-003",
@@ -2088,7 +3238,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-004",
@@ -2096,7 +3251,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-005",
@@ -2104,7 +3264,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-006",
@@ -2112,7 +3277,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-007",
@@ -2120,7 +3290,12 @@
               "description": "",
               "prices": [
                 "350/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-008",
@@ -2128,7 +3303,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-009",
@@ -2136,7 +3316,12 @@
               "description": "",
               "prices": [
                 "300/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-liqueurs-010",
@@ -2144,7 +3329,12 @@
               "description": "",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2158,7 +3348,12 @@
               "description": "Servings by glass, 150ml",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-002",
@@ -2166,7 +3361,12 @@
               "description": "Servings by glass, 150ml 850/-",
               "prices": [
                 "4,000/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml 850/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-003",
@@ -2174,7 +3374,12 @@
               "description": "Sold by the bottle only.",
               "prices": [
                 "9,000/-"
-              ]
+              ],
+              "sourceDescription": "Sold by the bottle only.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-004",
@@ -2182,7 +3387,12 @@
               "description": "Servings by glass, 150ml 800/-",
               "prices": [
                 "4000/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml 800/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-005",
@@ -2190,7 +3400,12 @@
               "description": "Servings by glass, 150ml 1,000/-",
               "prices": [
                 "5,000"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml 1,000/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-006",
@@ -2198,7 +3413,12 @@
               "description": "Sold by the bottle only.",
               "prices": [
                 "8,000/-"
-              ]
+              ],
+              "sourceDescription": "Sold by the bottle only.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-007",
@@ -2206,7 +3426,12 @@
               "description": "By bottle only",
               "prices": [
                 "3,800/-"
-              ]
+              ],
+              "sourceDescription": "By bottle only",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-red-wine-008",
@@ -2214,7 +3439,12 @@
               "description": "Servings by glass, 150ml 800/-",
               "prices": [
                 "4,000/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml 800/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2228,7 +3458,12 @@
               "description": "Servings by glass, 150ml 700/-",
               "prices": [
                 "3,500/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass, 150ml 700/-",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2242,7 +3477,12 @@
               "description": "Servings by glass only",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "Servings by glass only",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-002",
@@ -2250,7 +3490,12 @@
               "description": "",
               "prices": [
                 "650/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-003",
@@ -2258,7 +3503,12 @@
               "description": "",
               "prices": [
                 "3,000/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-004",
@@ -2266,7 +3516,12 @@
               "description": "",
               "prices": [
                 "550/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-005",
@@ -2274,7 +3529,12 @@
               "description": "",
               "prices": [
                 "2,500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-006",
@@ -2282,7 +3542,12 @@
               "description": "",
               "prices": [
                 "1,000/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-007",
@@ -2290,7 +3555,12 @@
               "description": "",
               "prices": [
                 "5,000/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-008",
@@ -2298,7 +3568,12 @@
               "description": "",
               "prices": [
                 "3,500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-009",
@@ -2306,7 +3581,12 @@
               "description": "",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-010",
@@ -2314,7 +3594,12 @@
               "description": "",
               "prices": [
                 "3,500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-white-wine-011",
@@ -2322,7 +3607,12 @@
               "description": "",
               "prices": [
                 "750/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2336,7 +3626,12 @@
               "description": "",
               "prices": [
                 "850/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-002",
@@ -2344,7 +3639,12 @@
               "description": "",
               "prices": [
                 "4,500/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-003",
@@ -2352,7 +3652,12 @@
               "description": "",
               "prices": [
                 "8,000/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-004",
@@ -2360,7 +3665,12 @@
               "description": "by bottle only",
               "prices": [
                 "18,000/-"
-              ]
+              ],
+              "sourceDescription": "by bottle only",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         },
@@ -2374,7 +3684,12 @@
               "description": "Tusker, Tusker light, Tusker Malt, Guinness, White Cap, White Cap Light, Pilsner.",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "Tusker, Tusker light, Tusker Malt, Guinness, White Cap, White Cap Light, Pilsner.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-beer-002",
@@ -2382,7 +3697,12 @@
               "description": "The American classic, 500ml strong beer.",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "The American classic, 500ml strong beer.",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-beer-003",
@@ -2390,7 +3710,12 @@
               "description": "The American classic, medium beer",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "The American classic, medium beer",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-beer-004",
@@ -2398,7 +3723,12 @@
               "description": "Heineken, Corona Extra",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Heineken, Corona Extra",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-beer-005",
@@ -2406,7 +3736,12 @@
               "description": "Bilashaka",
               "prices": [
                 "450/-"
-              ]
+              ],
+              "sourceDescription": "Bilashaka",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "alcoholicbeverages-beer-006",
@@ -2414,7 +3749,12 @@
               "description": "KO pineapple & mint, KO mango & ginger, KO passion fruit & lime, KO lime & ginger",
               "prices": [
                 "400/-"
-              ]
+              ],
+              "sourceDescription": "KO pineapple & mint, KO mango & ginger, KO passion fruit & lime, KO lime & ginger",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         }
@@ -2436,7 +3776,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "cigarettes-cigarettes-002",
@@ -2444,7 +3789,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             },
             {
               "id": "cigarettes-cigarettes-003",
@@ -2452,7 +3802,12 @@
               "description": "",
               "prices": [
                 "600/-"
-              ]
+              ],
+              "sourceDescription": "",
+              "ingredients": "",
+              "allergens": null,
+              "mayContainAllergens": null,
+              "dietaryTags": null
             }
           ]
         }
