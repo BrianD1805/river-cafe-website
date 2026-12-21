@@ -1,8 +1,12 @@
-# The River Café — Ver-0.004
+# The River Café — Ver-0.005
 
-Contact Us Page Design. The approved Home and Gallery pages, shared header/sidebar and footer remain unchanged. All nine remaining unpublished routes continue to display their internal Coming Soon pages.
+Events Page Design. The approved Home, Gallery and Contact Us pages, shared header/sidebar and footer remain unchanged. All eight remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Modern Events page with the original banner and event section photographs, three event types, original capacities and restricted private function hours.
+- All eight photographs in the original Recent Events Gallery, original order and mirrored asymmetric arrangement; no visible photo descriptions or filters. Accessible full-size photo viewer with arrow keys, swipe and focus restoration.
+- Event enquiry buttons preserve the three original internal routes, which remain Coming Soon until their respective pages are migrated.
 
 - Modern two-column Contact Us page with a photo of the café, original published email, phone, location, postal address and opening hours.
 - Click-to-call, direct email and Google Maps directions.
@@ -14,7 +18,7 @@ Contact Us Page Design. The approved Home and Gallery pages, shared header/sideb
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.004, the npm semver is 0.4.0.
+The version display identifier is 0.005, the npm semver is 0.5.0.
 
 ## Deploy and activate the contact form
 

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "event-01",
+    "src": "/images/events/gallery/Events_004.jpeg",
+    "alt": "A bunch of desserts in glasses with spoons on a table.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "f5817e81d31b6d215db2adf0d21ac471bf4fa354a195ca46f5ec9085bd739dd8"
+  },
+  {
+    "id": "event-02",
+    "src": "/images/events/gallery/Events_008.jpeg",
+    "alt": "A table set for a dinner party with a view of trees in the background.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "ee551fc136f7ab5c1f33a33fde6a86b709c54176fb1620caadfce9a12ccd2f17"
+  },
+  {
+    "id": "event-03",
+    "src": "/images/events/gallery/Events_003.jpeg",
+    "alt": "A group of chefs are preparing food in a kitchen.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "50d74ace81b0e1d634136973117ab4494f5b2346b8a4492f536d74923dfe7eaf"
+  },
+  {
+    "id": "event-04",
+    "src": "/images/events/gallery/Events_007.jpeg",
+    "alt": "A patio with tables and chairs set up for an event.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "99a6fedc828dea81f79724bcc22d56a682e80f15d6d573e8ed2d885180e5060f"
+  },
+  {
+    "id": "event-05",
+    "src": "/images/events/gallery/Events_006.jpeg",
+    "alt": "A group of chefs are posing for a picture in a kitchen.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "fe94a18e589449a152f881303ad4de9e92546c828782e2fb8298fe4bb64561ea"
+  },
+  {
+    "id": "event-06",
+    "src": "/images/events/gallery/Events_005.jpeg",
+    "alt": "A tray of desserts with spoons in them on a table.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "a1ca082c7425b6eb0800f7f1c7c3531aba755b1265eb0699b508185dab0df8e2"
+  },
+  {
+    "id": "event-07",
+    "src": "/images/events/gallery/Events_001.jpeg",
+    "alt": "A tray of glasses filled with food and spoons on a table.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "931e4a380e9aba28caf4375787d9f0dbfe05a9ebc3bf3ceb6f2b3cff790e3c58"
+  },
+  {
+    "id": "event-08",
+    "src": "/images/events/gallery/Events_002.jpeg",
+    "alt": "A table set for a dinner party with a candle on it.",
+    "width": 1280,
+    "height": 622,
+    "sha256": "ddb301fa8b35e865ee335ca9304f52cbfbd61862523f638d897085163150aae2"
+  }
+]

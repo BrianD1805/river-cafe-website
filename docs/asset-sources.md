@@ -49,3 +49,29 @@ All 20 published entries from https://www.therivercafekenya.com/gallery, in orig
 ## Contact — Ver-0.004
 
 Contact details and opening hours verified from https://www.therivercafekenya.com/contact. The contact page reuses the locally bundled original Gallery image gallery-01.webp of the café terrace. No additional image downloads or alterations.
+
+## Events — Ver-0.005
+
+Original event details and gallery arrangement from https://www.therivercafekenya.com/events. All eight original gallery JPEGs are bundled unmodified, in the original order, from the original gallery asset URLs.
+
+| Original order | File |
+|---|---|
+| 1 | Events_004.jpeg |
+| 2 | Events_008.jpeg |
+| 3 | Events_003.jpeg |
+| 4 | Events_007.jpeg |
+| 5 | Events_006.jpeg |
+| 6 | Events_005.jpeg |
+| 7 | Events_001.jpeg |
+| 8 | Events_002.jpeg |
+
+The desktop live gallery uses two mirrored asymmetric groups with a 40/30/30 and 30/30/40 pattern and 5px per-picture padding. The original mobile gallery has a full-width square, two half-width squares, and a full-width wide picture, repeated twice, with 3px per-picture padding. Original alt attributes remain non-visible for accessibility; no picture descriptions, captions or filters appear on this page or in its viewer. The full-size viewer uses the original files. The source original 1280×622 image checksums are recorded in app/events/event-gallery-data.json.
+
+| Local event section original | Published file |
+|---|---|
+| events-hero.jpg | 0G9A4587-f05f3a02-2880w.jpg |
+| events-catering.jpg | DSC_6547-2880w.jpg |
+| events-cocktail.png | Cocktail+Party+Event-2880w.png |
+| events-a-la-carte.jpg | 0G9A4626-2880w.jpg |
+
+WebP versions of the event section images are used for fast loading; original assets remain unchanged.

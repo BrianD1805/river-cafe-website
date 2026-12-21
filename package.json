@@ -1,6 +1,6 @@
 {
   "name": "river-cafe-website",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/foundation.test.mjs tests/home.test.mjs tests/routes.test.mjs tests/gallery.test.mjs tests/contact.test.mjs"
+    "test": "node --test tests/foundation.test.mjs tests/home.test.mjs tests/routes.test.mjs tests/gallery.test.mjs tests/contact.test.mjs tests/events.test.mjs"
   },
   "dependencies": {
     "@fontsource/ubuntu": "^5.3.1",
