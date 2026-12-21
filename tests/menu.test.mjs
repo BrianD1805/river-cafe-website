@@ -43,7 +43,7 @@ test("stable IDs and unaltered source price text support future migration", () =
 });
 
 test("the menu page uses the typed dataset, section shortcuts and local photos", () => {
-  assert.match(read("app/menu/page.tsx"), /<MenuBrowser data=\{menu\}/);
+  assert.match(read("app/menu/page.tsx"), /<MenuBrowser data=\{data\}/);
   assert.match(read("app/menu/menu-browser.tsx"), /WeeklySpecials/);
   assert.match(read("app/menu/menu-browser.tsx"), /id="Beverages"/);
   assert.match(read("app/menu/menu-browser.tsx"), /type="search"/);

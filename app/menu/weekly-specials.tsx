@@ -6,6 +6,14 @@ const formatter = new Intl.DateTimeFormat("en-GB", {
 });
 
 export default function WeeklySpecials({ specials }: { specials: MenuData["specials"] }) {
+  if (!specials) return (
+    <section id="WeeklySpecials" className="rc-menu-specials rc-menu-anchor" aria-labelledby="weekly-specials-title">
+      <div className="rc-specials-banner"><div className="rc-specials-heading">
+        <h2 id="weekly-specials-title" className="rc-specials-title">Weekly Specials</h2>
+        <p className="rc-specials-copy">Please ask your waitron about our current daily specials.</p>
+      </div></div>
+    </section>
+  );
   const start = new Date(specials.validFrom + "T00:00:00Z");
   const end = new Date(specials.validTo + "T00:00:00Z");
   const dateLabel = specials.validFrom.slice(0, 7) === specials.validTo.slice(0, 7)

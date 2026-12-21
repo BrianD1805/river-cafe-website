@@ -32,7 +32,7 @@ export type MenuData = {
   capturedOn: string;
   currency: string;
   notes: { pricing: string; payment: string; dailySpecials: string };
-  specials: { validFrom: string; validTo: string; categories: MenuCategory[] };
+  specials: { validFrom: string; validTo: string; categories: MenuCategory[] } | null;
   groups: MenuGroup[];
 };
 

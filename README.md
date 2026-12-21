@@ -1,8 +1,12 @@
-# The River Café — Ver-0.008.3
+# The River Café — Ver-0.009
 
 Menu page. All regular menu sections and the existing weekly specials now have a complete, responsive menu design. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All four remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Ver-0.009: Supabase-backed menu and same-project secure admin. All existing regular menu entries and specials are imported through a transactional, one-time seed. Public menu presentation, routes and forms retain the approved styling.
+- Admin at `/admin`: owner-authorised email/password login, menu and category editing, availability, verified dietary information, scheduled specials drafts, publishing and archiving. Public read-only access is enforced in PostgreSQL with row-level security. Database writes are authorised both in Next.js and in Supabase.
+- Follow **[Supabase setup](docs/supabase-setup.md)** before deploying the connected build. The unconfigured preview retains the bundled approved menu snapshot; once connected, Supabase is the authoritative menu source. If the configured database is unavailable, the public menu displays an availability notice rather than stale prices.
 
 - Ver-0.008.3: restored the original Menu hero with the original desktop and mobile photos, translucent panel, price/payment notices and existing buttons plus the Weekly Specials anchor. Sticky navigation is retained. Specials only are centred, one-column, bold names with inline prices and locally bundled Dancing Script, 30px desktop and 24px mobile, for descriptions/listed ingredients. The decorative dividers, original special data, regular menu layout and accordions remain intact.
 
@@ -11,7 +15,7 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 
 - Complete public menu: 263 regular entries across 36 categories and eight published weekly specials (19–25 December 2026). Source wording, descriptions and prices retained; the one missing standalone price is explicitly marked Ask for price. Eggs Benedict retains its published priced variants.
 - Weekly specials feature banner, section navigation, category shortcuts, searchable regular menu and all original menu content. Preserves homepage deep links.
-- Database-ready local data contract. See docs/menu-data-handover.md for the proposed future Supabase migration and administration approach.
+- Structured menu data contract and completed Supabase migration. See docs/menu-data-handover.md for data details.
 
 - Shared custom dropdown and calendar controls on all three event enquiry forms, matching the River Café green, Ubuntu font and existing fields. The Contact Us form already contains no dropdown or date fields and is unchanged.
 - Calendar opens directly to the right of its trigger when room permits; otherwise immediately below or above, fitting the visible viewport. Dropdown is aligned to its trigger. Both track the trigger on scroll and resize, close on outside click/Escape, and support keyboard selection.
@@ -31,12 +35,12 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 - Responsive enquiry form with Name, Phone, Email and Message. Name, email and message are required; phone is optional.
 - Integrated Netlify Forms submission, no additional project, credentials, or packages. Static detection form at public/__forms.html; AJAX encoding, honeypot, submission feedback and retained input on errors.
 - Development search indexing remains disabled. The new site is a public preview, not a protected site.
-- The menu uses a structured, local data source; Supabase and admin are not wired yet.
+
 
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.008.3, the npm semver is 0.8.3.
+The version display identifier is 0.009, the npm semver is 0.9.0.
 
 ## Deploy and activate the forms
 
@@ -52,4 +56,4 @@ Do not change the existing domain or DNS until all pages have been migrated and 
 
 ## Further work
 
-Build and approve the four remaining pages individually, replacing their Coming Soon implementations. Retain existing URLs. Connect the approved menu design to Supabase and develop a secure /admin within this same project.
+Build and approve the four remaining pages individually, replacing their Coming Soon implementations. Retain existing URLs. Complete client review of the connected menu and admin workflows; consider password recovery, account management, and other admin improvements after approval.

@@ -1,6 +1,6 @@
 {
   "name": "river-cafe-website",
-  "version": "0.8.3",
+  "version": "0.9.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,11 +8,13 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/foundation.test.mjs tests/home.test.mjs tests/routes.test.mjs tests/gallery.test.mjs tests/contact.test.mjs tests/events.test.mjs tests/event-enquiry.test.mjs tests/form-controls.test.mjs tests/menu.test.mjs"
+    "test": "node --test tests/foundation.test.mjs tests/home.test.mjs tests/routes.test.mjs tests/gallery.test.mjs tests/contact.test.mjs tests/events.test.mjs tests/event-enquiry.test.mjs tests/form-controls.test.mjs tests/menu.test.mjs tests/admin.test.mjs"
   },
   "dependencies": {
     "@fontsource/dancing-script": "5.3.1",
     "@fontsource/ubuntu": "^5.3.1",
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "2.121.0",
     "next": "16.5.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"

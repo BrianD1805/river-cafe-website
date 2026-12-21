@@ -17,6 +17,6 @@ test("Netlify uses the Next.js production build", () => {
 });
 test("development preview is not indexable", () => {
   assert.match(read("app/layout.tsx"), /index: false, follow: false/);
-  assert.match(read("app/version.ts"), /"0\.008\.3"/);
+  assert.match(read("app/version.ts"), /"0\.009"/);
 });
 
