@@ -31,8 +31,8 @@ test("all original navigation and linked menu/event paths remain available", () 
   assert.match(footer, /dog-policy/);
   assert.match(footer, /playground-safety/);
   assert.match(footer, /5:45pm/);
-  assert.match(source, /migratedPaths = new Set\(\["\/"\]\)/);
-  assert.match(source, /https:\/\/www\.therivercafekenya\.com/);
+  assert.match(source, /return path;/);
+  assert.doesNotMatch(source, /therivercafekenya\.com/);
 });
 
 test("mobile navigation and review controls have accessible labels", () => {

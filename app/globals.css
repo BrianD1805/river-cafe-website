@@ -171,3 +171,64 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green-dark); ou
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Pending pages share the approved site chrome; the Home layout is unchanged. */
+.coming-soon-section {
+  display: grid;
+  place-items: center;
+  min-height: clamp(480px, 76svh, 760px);
+  padding: clamp(32px, 6vw, 88px) clamp(20px, 5vw, 70px);
+  background: var(--soft);
+}
+.coming-soon-panel {
+  position: relative;
+  width: min(100%, 720px);
+  padding: clamp(42px, 6vw, 76px) clamp(22px, 5vw, 55px);
+  border: 1px solid #e0e5df;
+  border-radius: 5px;
+  background: #fff;
+  text-align: center;
+}
+.coming-soon-panel h1 {
+  margin: 0;
+  font-size: clamp(31px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.2;
+  overflow-wrap: break-word;
+  letter-spacing: -.025em;
+}
+.coming-soon-divider {
+  display: block;
+  width: 46px;
+  height: 2px;
+  background: var(--brand-green);
+  margin: 28px auto 25px;
+}
+.coming-soon-message {
+  margin: 0 0 29px;
+  color: var(--muted);
+  font-size: clamp(21px, 2.2vw, 26px);
+  font-weight: 400;
+}
+.coming-soon-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 9px 24px;
+  border-radius: 4px;
+  background: var(--green-dark);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background .18s ease;
+}
+.coming-soon-home:hover { background: #065d34; }
+.coming-soon-anchor { position: absolute; top: 0; }
+@media (max-width: 959px) {
+  .coming-soon-section { min-height: clamp(440px, 70svh, 660px); }
+  .coming-soon-anchor { scroll-margin-top: 95px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .coming-soon-home { transition: none; }
+}

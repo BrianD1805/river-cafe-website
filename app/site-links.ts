@@ -1,11 +1,7 @@
-// Until each page is migrated, visitors can still reach the published content.
-// Move a path into migratedPaths only when the corresponding new page is ready.
-export const LIVE_SITE = "https://www.therivercafekenya.com";
-const migratedPaths = new Set(["/"]);
-
+// Keep all page navigation within this Next.js site during the migration.
+// Each pending route has its own Coming Soon page until its full design is approved.
 export function siteHref(path: string): string {
-  const pathname = path.split("#")[0];
-  return migratedPaths.has(pathname) ? path : `${LIVE_SITE}${path}`;
+  return path;
 }
 
 export const navigation = [
