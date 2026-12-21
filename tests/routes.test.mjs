@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const pending = [
-  "menu", "our-tea-and-coffee", "fkf",
+  "our-tea-and-coffee", "fkf",
   "dog-policy", "playground-safety"
 ];
-test("all five remaining client page routes have a dedicated Coming Soon page", () => {
+test("all four remaining client page routes have a dedicated Coming Soon page", () => {
   for (const slug of pending) {
     const page = read(`app/${slug}/page.tsx`);
     assert.match(page, /<ComingSoon title="/, slug);
@@ -19,9 +19,4 @@ test("the shared Coming Soon page links back internally and remains non-indexabl
   assert.match(page, /href="\/"/);
   assert.match(page, /index: false, follow: false/);
   assert.doesNotMatch(page, /therivercafekenya\.com/);
-});
-test("menu deep links are retained on the pending menu, without publishing real menu content", () => {
-  const menu = read("app/menu/page.tsx");
-  for (const anchor of ["Breakfast", "Lunch", "Drinks"]) assert.ok(menu.includes(`"${anchor}"`));
-  assert.match(menu, /<ComingSoon title="Menu"/);
 });

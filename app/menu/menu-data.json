@@ -1,0 +1,2462 @@
+{
+  "source": "https://www.therivercafekenya.com/menu",
+  "capturedOn": "2026-12-21",
+  "currency": "KES",
+  "notes": {
+    "pricing": "Menu Prices inclusive VAT, service charge 4% and catering levy.",
+    "payment": "Accepted payment methods: Visa, Mastercard, Amex, mpesa and cash.",
+    "dailySpecials": "In addition to the items below, we offer daily specials made with fresh, seasonal, Kenyan ingredients. Be sure to ask your waitron about our daily specials."
+  },
+  "specials": {
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-25",
+    "categories": [
+      {
+        "id": "special-breakfast",
+        "title": "Breakfast",
+        "items": [
+          {
+            "id": "special-1902053135",
+            "name": "Egg Benedict, avocado on Hash Brown (V)",
+            "description": "With vegetables or salad",
+            "prices": [
+              "1,500/-"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "special-soup-starters",
+        "title": "Soup & Starters",
+        "items": [
+          {
+            "id": "special-1519895947",
+            "name": "Roasted Tomato & Basil Soup",
+            "description": "",
+            "prices": [
+              "750/-"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "special-light-lunch-main-course",
+        "title": "Light lunch & Main course",
+        "items": [
+          {
+            "id": "special-1840149476",
+            "name": "Gnocchi with Pesto & Bacon",
+            "description": "",
+            "prices": [
+              "1,700/-"
+            ]
+          },
+          {
+            "id": "special-1216052149",
+            "name": "Satay Chicken Wrap",
+            "description": "Red cabbage, carrots, wrap, avocado, chips or salad",
+            "prices": [
+              "1,600/-"
+            ]
+          },
+          {
+            "id": "special-1716114854",
+            "name": "Aubergine & Halloumi Curry",
+            "description": "Served with spinach and onion rice",
+            "prices": [
+              "1,400/-"
+            ]
+          },
+          {
+            "id": "special-1532884805",
+            "name": "Caramelized Onion, Smashed Burger Quesadilla",
+            "description": "With cheddar cheese, Russian mayo, guacamole, salsa & sour cream",
+            "prices": [
+              "1,650/-"
+            ]
+          },
+          {
+            "id": "special-1850715105",
+            "name": "Grilled Ribeye Steak",
+            "description": "Served with chips, glazed carrots and a choice of bearnaise or pepper sauce",
+            "prices": [
+              "3,700/-"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "special-dessert",
+        "title": "Dessert",
+        "items": [
+          {
+            "id": "special-1381373050",
+            "name": "Sticky Toffee Pudding",
+            "description": "With a scoop of vanilla ice-cream",
+            "prices": [
+              "900/-"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "Breakfast",
+      "title": "Breakfast Menu",
+      "navLabel": "Breakfast",
+      "image": "/images/menu/breakfast.webp",
+      "categories": [
+        {
+          "id": "breakfast-all-day-breakfast",
+          "title": "All-Day Breakfast",
+          "items": [
+            {
+              "id": "breakfast-all-day-breakfast-001",
+              "name": "Steak & Eggs",
+              "description": "Pan-fried beef fillet, two eggs any style, grilled tomato, breakfast potatoes",
+              "prices": [
+                "1,200/-"
+              ]
+            },
+            {
+              "id": "breakfast-all-day-breakfast-002",
+              "name": "Eggs Any Style",
+              "description": "Served with brown, white or sour dough toast, breakfast potatoes, bacon & sausage, two eggs poached, fried, scrambled or boiled, 1,500/- ✦ without bacon, sausage 1.500/-",
+              "prices": [
+                "1,500/-"
+              ]
+            },
+            {
+              "id": "breakfast-all-day-breakfast-003",
+              "name": "Eggs Benedict",
+              "description": "Poached eggs, toasted brioche, hollandaise sauce, breakfast potatoes.\n✦Smoked salmon 2,000/-\n✦ Eggs Florentine 1,100/-\n✦ Bacon 1,500/-",
+              "prices": []
+            },
+            {
+              "id": "breakfast-all-day-breakfast-004",
+              "name": "Omelettes",
+              "description": "Served with bacon, sausage, brown, white or sour dough toast, Spinach, mushroom, tomato, onions, pepper, fresh herbs",
+              "prices": [
+                "1,500/-"
+              ]
+            },
+            {
+              "id": "breakfast-all-day-breakfast-005",
+              "name": "American-Style Pancakes",
+              "description": "Berry compote or syrup, vanilla whipped cream",
+              "prices": [
+                "1,000/-"
+              ]
+            },
+            {
+              "id": "breakfast-all-day-breakfast-006",
+              "name": "Breakfast Wrap",
+              "description": "Zucchini, cheddar cheese, carrots, onions, scrambled eggs",
+              "prices": [
+                "950/-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Lunch",
+      "title": "Lunch Menu",
+      "navLabel": "Lunch",
+      "image": "/images/menu/lunch.webp",
+      "categories": [
+        {
+          "id": "lunch-soups-starters",
+          "title": "Soups & Starters",
+          "items": [
+            {
+              "id": "lunch-soups-starters-001",
+              "name": "Roasted butternut soup",
+              "description": "",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "lunch-soups-starters-002",
+              "name": "Chicken Wings 5 pcs",
+              "description": "Coating choices: Honey mustard, BBQ, teriyaki, honey glazed with sesame seeds or plain.",
+              "prices": [
+                "1,400/-"
+              ]
+            },
+            {
+              "id": "lunch-soups-starters-003",
+              "name": "Spinach and artichoke dip with tortilla chips",
+              "description": "",
+              "prices": [
+                "1,200/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-salads",
+          "title": "Salads",
+          "items": [
+            {
+              "id": "lunch-salads-001",
+              "name": "Prawn, Mango and Avocado Salad",
+              "description": "Topped with rocket & cherry tomatoes",
+              "prices": [
+                "2,500/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-002",
+              "name": "Cobb Salad",
+              "description": "Chicken, bacon, avocado, egg, tomatoes, blue cheese",
+              "prices": [
+                "1,800/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-003",
+              "name": "Grilled Thai Beef Salad",
+              "description": "Sautéed beef fillet in a mixed green salad served with a chilli-kaffir lime dressing",
+              "prices": [
+                "1,350/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-004",
+              "name": "Chicken Couscous Salad",
+              "description": "Couscous, mixed salad, cucumber, tomatoes, raisins, onion, coriander, black olives, lemon, green chilli",
+              "prices": [
+                "1,300/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-005",
+              "name": "Chicken Caesar Salad",
+              "description": "Romaine lettuce, anchovies, parmesan cheese, croutons, classic Caesar dressing",
+              "prices": [
+                "1,500/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-006",
+              "name": "Chicken Caesar & avocado salad",
+              "description": "",
+              "prices": [
+                "1,600/-"
+              ]
+            },
+            {
+              "id": "lunch-salads-007",
+              "name": "Roasted broccoli & cannelini bean salad",
+              "description": "Mixed green salad, cherry tomatoes, onions with a mustard dressing.",
+              "prices": [
+                "1,400/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-vegetarian",
+          "title": "Vegetarian",
+          "items": [
+            {
+              "id": "lunch-vegetarian-001",
+              "name": "Pesto, Mozzarella & Tomato Sandwich",
+              "description": "Toasted panini with choice of side salad or chips",
+              "prices": [
+                "1,000/-"
+              ]
+            },
+            {
+              "id": "lunch-vegetarian-002",
+              "name": "Mixed Bean Quesadilla",
+              "description": "Mixed beans, sweet corn, zucchini, carrots, sour cream, guacamole, coriander, salsa",
+              "prices": [
+                "1,200/-"
+              ]
+            },
+            {
+              "id": "lunch-vegetarian-003",
+              "name": "Tofu",
+              "description": "Black pepper tofu with steamed rice and sauteéd spinach.",
+              "prices": [
+                "1,200/-"
+              ]
+            },
+            {
+              "id": "lunch-vegetarian-004",
+              "name": "Chickpea & Quinoa Burger",
+              "description": "Onion, coriander, mash avocado & tahini sauce. Served with a side salad or chips",
+              "prices": [
+                "1,300/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-pasta",
+          "title": "Pasta",
+          "items": [
+            {
+              "id": "lunch-pasta-001",
+              "name": "Rigatoni all’Arrabbiata (V)",
+              "description": "Cooked al dente with garlic, basil, chillies, olive oil and topped with parmesan cheese",
+              "prices": [
+                "1,100/-"
+              ]
+            },
+            {
+              "id": "lunch-pasta-002",
+              "name": "Butternut Squash & Ricotta Cheese Ravioli (V)",
+              "description": "Fresh ravioli filled with roasted butternut squash\nwith Ricotta cheese topped with butter sage sauce.",
+              "prices": [
+                "1,800/-"
+              ]
+            },
+            {
+              "id": "lunch-pasta-003",
+              "name": "Penne di pollo (chicken)",
+              "description": "Cooked al dente with pan fried chicken, artichokes and mushrooms in a creamy sauce with parmesan cheese",
+              "prices": [
+                "1,850/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-the-steaks",
+          "title": "The Steaks",
+          "items": [
+            {
+              "id": "lunch-the-steaks-001",
+              "name": "Fillet steak",
+              "description": "Medium unless otherwise requested\nServed with chips and a choice of béarnaise or pepper sauce. (200g raw)",
+              "prices": [
+                "2,500/-"
+              ]
+            },
+            {
+              "id": "lunch-the-steaks-002",
+              "name": "Kihanya Special",
+              "description": "Chilli, tomato & onion-sautéed beef served with ugali & spinach",
+              "prices": [
+                "2,000/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-beef-burgers",
+          "title": "Beef Burgers",
+          "items": [
+            {
+              "id": "lunch-beef-burgers-001",
+              "name": "The Burger",
+              "description": "200g patty, white onion, lettuce, tomato slices, home-made sesame bun, mayonnaise, chips",
+              "prices": [
+                "1,300/-"
+              ]
+            },
+            {
+              "id": "lunch-beef-burgers-002",
+              "name": "Bacon & Cheese Burger",
+              "description": "Bacon, cheddar cheese on 200g patty, white onion, tomato slices, home-made sesame bun, chips",
+              "prices": [
+                "1,700/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-poultry",
+          "title": "Poultry",
+          "items": [
+            {
+              "id": "lunch-poultry-001",
+              "name": "The Chicken Burger",
+              "description": "Deep-fried, buttermilk-battered chicken, homemade sesame bun, Russian mayonnaise, tomato, red cabbage coleslaw, chips",
+              "prices": [
+                "1,600/-"
+              ]
+            },
+            {
+              "id": "lunch-poultry-002",
+              "name": "Chicken nugget tempura & chips",
+              "description": "",
+              "prices": []
+            },
+            {
+              "id": "lunch-poultry-003",
+              "name": "Chicken BLT sandwich",
+              "description": "Chicken, tomato, aged beef bacon and lettuce with chips or salad",
+              "prices": [
+                "1,600/-"
+              ]
+            },
+            {
+              "id": "lunch-poultry-004",
+              "name": "Grilled chicken breast",
+              "description": "Served with chips, steamed vegetables and mushroom sauce",
+              "prices": [
+                "1,700/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-pork",
+          "title": "Pork",
+          "items": [
+            {
+              "id": "lunch-pork-001",
+              "name": "Pulled Pork Sandwich",
+              "description": "Pork, home-made barbecue sauce, potato bun, coleslaw, chips",
+              "prices": [
+                "1,600/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-fish",
+          "title": "Fish",
+          "items": [
+            {
+              "id": "lunch-fish-001",
+              "name": "Pan-fried Fish Piccata",
+              "description": "Seasonal fish fillet, lightly dusted in herbed flour, parsley potatoes, butter-lemon caper sauce",
+              "prices": [
+                "2,400/-"
+              ]
+            },
+            {
+              "id": "lunch-fish-002",
+              "name": "Fish & Chips",
+              "description": "Battered white fish served, chips, salad, tartar sauce",
+              "prices": [
+                "2,700/-"
+              ]
+            },
+            {
+              "id": "lunch-fish-003",
+              "name": "Deep fried fish fingers",
+              "description": "",
+              "prices": [
+                "1,500/-"
+              ]
+            },
+            {
+              "id": "lunch-fish-004",
+              "name": "Norwegian Salmon",
+              "description": "Norwegian salmon fillet grilled or teriyaki sauce served with grilled broccoli and crispy potatoes.",
+              "prices": [
+                "3,700/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-kiddies-menu-up-to-12",
+          "title": "Kiddie’s Menu (up to 12)",
+          "items": [
+            {
+              "id": "lunch-kiddies-menu-up-to-12-001",
+              "name": "Macaroni & cheese",
+              "description": "",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "lunch-kiddies-menu-up-to-12-002",
+              "name": "Spaghetti Bolognese",
+              "description": "",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "lunch-kiddies-menu-up-to-12-003",
+              "name": "Chicken Nuggets & Chips",
+              "description": "",
+              "prices": [
+                "1,200/-"
+              ]
+            },
+            {
+              "id": "lunch-kiddies-menu-up-to-12-004",
+              "name": "Fish Fingers",
+              "description": "",
+              "prices": [
+                "1,000/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-side-dishes",
+          "title": "Side Dishes",
+          "items": [
+            {
+              "id": "lunch-side-dishes-001",
+              "name": "Avocado",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-002",
+              "name": "Breakfast Potatoes",
+              "description": "",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-003",
+              "name": "Bacon",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-004",
+              "name": "Toast",
+              "description": "brown, white or sour dough toast",
+              "prices": [
+                "150/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-005",
+              "name": "Blue Cheese",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-006",
+              "name": "Home-made chili",
+              "description": "",
+              "prices": [
+                "120/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-007",
+              "name": "Mayonnaise",
+              "description": "",
+              "prices": [
+                "100/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-008",
+              "name": "Salmon",
+              "description": "",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-009",
+              "name": "Eggs",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-010",
+              "name": "Mashed potatoes",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-011",
+              "name": "Mushroom",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-012",
+              "name": "Guacamole",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-013",
+              "name": "Steamed Vegetables",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-014",
+              "name": "Side salad",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-015",
+              "name": "Cheddar cheese",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-016",
+              "name": "Chips",
+              "description": "",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-017",
+              "name": "Chicken/pork sausage",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-018",
+              "name": "Onions",
+              "description": "",
+              "prices": [
+                "150/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-019",
+              "name": "Tomato",
+              "description": "",
+              "prices": [
+                "100/-"
+              ]
+            },
+            {
+              "id": "lunch-side-dishes-020",
+              "name": "Beef samosa",
+              "description": "Minced meat, onions, chili and cumin. (4pcs)",
+              "prices": [
+                "300/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lunch-desserts",
+          "title": "Desserts",
+          "items": [
+            {
+              "id": "lunch-desserts-001",
+              "name": "Bread & Butter",
+              "description": "Home-made vanilla ice cream or whipped cream",
+              "prices": [
+                "750/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-002",
+              "name": "Orange Pudding",
+              "description": "Home-made crème Anglaise",
+              "prices": [
+                "750/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-003",
+              "name": "Crème Brûlée",
+              "description": "Baked vanilla custard with “burnt”, caramelized sugar topping",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-004",
+              "name": "Chocolate Brownies",
+              "description": "Served with home-made vanilla ice-cream or whipped cream",
+              "prices": [
+                "950/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-005",
+              "name": "Lemon Cheese Cake",
+              "description": "",
+              "prices": [
+                "850/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-006",
+              "name": "Carrot Cake",
+              "description": "Cream-cheese frosting",
+              "prices": [
+                "850/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-007",
+              "name": "Death By Chocolate",
+              "description": "Rich chocolate cake with home-made vanilla ice cream",
+              "prices": [
+                "950/-"
+              ]
+            },
+            {
+              "id": "lunch-desserts-008",
+              "name": "Home- made vanilla ice-cream",
+              "description": "1 scoop 350/-\n3 sccops 750/-",
+              "prices": [
+                "750/-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Drinks",
+      "title": "Beverages",
+      "navLabel": "Beverages",
+      "image": "/images/beverages.jpg",
+      "categories": [
+        {
+          "id": "drinks-teas",
+          "title": "Teas",
+          "items": [
+            {
+              "id": "drinks-teas-001",
+              "name": "Kenya Tea Hot or Iced",
+              "description": "",
+              "prices": [
+                "250/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-002",
+              "name": "Chai Latte",
+              "description": "Chai tea concentrate with extracted tea frothed milk dusted with cinnamon",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-003",
+              "name": "Earl Grey",
+              "description": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers & bergamot oil",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-004",
+              "name": "Liquorice & Vanilla",
+              "description": "Sri Lanka black tea, liquorice root & natural vanilla",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-005",
+              "name": "Darjeeling loose leaf",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-006",
+              "name": "Lapsang Suochong",
+              "description": "",
+              "prices": [
+                "550/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-007",
+              "name": "Bai Hao Silver Needle White Tea",
+              "description": "",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-008",
+              "name": "Oolong Ti Guan Yin Toppest",
+              "description": "",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-009",
+              "name": "Jasmine Green Tea",
+              "description": "Loose leaf Chinese jasmine",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-010",
+              "name": "Apple Pie Tea Blend",
+              "description": "Chinese green tea, apple pieces, cloves, cinnamon & natural flavor",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-011",
+              "name": "Mango-pineapple-passion green tea",
+              "description": "Chinese jasmine green tea, pineapple & mango pieces, passion fruit",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-012",
+              "name": "Passion Tea",
+              "description": "Black tea, passion juice, lime juice (served cold)",
+              "prices": [
+                "250/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-013",
+              "name": "Passion dawa",
+              "description": "Ginger, lime, passion juice, honey (served cold)",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-014",
+              "name": "Mango Banana black v2",
+              "description": "",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-015",
+              "name": "Kenyan Masala/Ginger tea",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-016",
+              "name": "Coconut christmass V2",
+              "description": "",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-teas-017",
+              "name": "Kenyan mixed Tea",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-herbal-teas-tisanes",
+          "title": "Herbal Teas/Tisanes",
+          "items": [
+            {
+              "id": "drinks-herbal-teas-tisanes-001",
+              "name": "Summer Berry",
+              "description": "Hibiscus petals, rose petals, apple peel, rosehip, natural flavor",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-002",
+              "name": "Butterscotch Rooibos",
+              "description": "Rooibos, liquorice, cinnamon, fenugreek, natural flavoring",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-003",
+              "name": "Chocolate & Chilli",
+              "description": "Chilli seeds, cocoa shells, natural chocolate",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-004",
+              "name": "Lemon & Ginger",
+              "description": "Hibiscus flowers, apple peel, lemon peel, lemongrass, ginger",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-005",
+              "name": "Rose & Vanilla",
+              "description": "Rose petals, natural vanilla",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-006",
+              "name": "Minty Blend",
+              "description": "Peppermint, fennel",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-herbal-teas-tisanes-007",
+              "name": "Honeybush",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-special-iced-hebal-teas",
+          "title": "Special Iced Hebal Teas",
+          "items": [
+            {
+              "id": "drinks-special-iced-hebal-teas-001",
+              "name": "Earl Grey Iced",
+              "description": "Sri Lanka black tea, cornflowers, lemon peel, orange flowers and bergamot oil.",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-special-iced-hebal-teas-002",
+              "name": "Butterscotch Rooibos Iced",
+              "description": "Rooibos, liquorice, cinnamon, fenugreek and natural flavoring",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-special-iced-hebal-teas-003",
+              "name": "Chocolate & Chili Iced",
+              "description": "Chili seeds, cocoa shells and natural chocolate",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-special-iced-hebal-teas-004",
+              "name": "Mint Blend Iced",
+              "description": "Pepper mint & fennel",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-special-iced-hebal-teas-005",
+              "name": "Troopicooler Tea Iced",
+              "description": "Lemon Grass, Rose Petals, Hibiscus petal, Apple peel and natural flavoring",
+              "prices": [
+                "500/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-coffee",
+          "title": "Coffee",
+          "items": [
+            {
+              "id": "drinks-coffee-001",
+              "name": "Single Espresso",
+              "description": "Single shot of Espresso",
+              "prices": [
+                "250/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-002",
+              "name": "Double Espresso",
+              "description": "Double shot of Espresso",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-003",
+              "name": "Single Cappuccino Con Panna",
+              "description": "One third espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-004",
+              "name": "Double Cappuccino Con Panna",
+              "description": "Double espresso, frothed milk , chocolate or cinnamon dusting and a scoop of vanilla ice cream",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-005",
+              "name": "Affogato",
+              "description": "double shot of espresso and a scoop of vanilla ice cream",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-006",
+              "name": "Single Cappuccino",
+              "description": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-007",
+              "name": "Double Cappuccino",
+              "description": "One-third each espresso, steamed milk froth, cinnamon or chocolate\ndusting",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-008",
+              "name": "Bailey’s Cappuccino",
+              "description": "Single Bailey’s Cream, steamed milk & milk froth",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-009",
+              "name": "Caramelccino/Macaroonccino",
+              "description": "Cappuccino with shot of either hazelnut or caramel syrup",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-010",
+              "name": "Café Mocha",
+              "description": "Espresso, chocolate syrup & steamed milk",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-011",
+              "name": "Mint Mocha",
+              "description": "Espresso, chocolate, mint syrup & steamed milk",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-012",
+              "name": "Amaretto Mocha",
+              "description": "Chocolate syrup, single espresso, Amaretto shot & whipped cream",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-013",
+              "name": "Single Café Latte",
+              "description": "Single espresso, steamed milk",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-014",
+              "name": "Double café latte",
+              "description": "Double espresso with frothed milk",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-015",
+              "name": "Vanilla Latte",
+              "description": "Espresso vanilla syrup, steamed milk",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-016",
+              "name": "Kahawa Spiced Latte",
+              "description": "Single espresso, frothed milk, cinnamon & kahawa concentrate",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-017",
+              "name": "Café au lait",
+              "description": "Filter coffee, frothed milk",
+              "prices": [
+                "250/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-018",
+              "name": "Irish coffee",
+              "description": "Coffee, whiskey, brown sugar, whipped cream",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-019",
+              "name": "Americano",
+              "description": "Single espresso, hot water",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-020",
+              "name": "Americano double",
+              "description": "Double espresso, hot water",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-021",
+              "name": "Macchiato",
+              "description": "Single espresso, frothed milk",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-022",
+              "name": "Syrups single shot",
+              "description": "Choice of hazel, caramel, vanilla or mint",
+              "prices": [
+                "150/-"
+              ]
+            },
+            {
+              "id": "drinks-coffee-023",
+              "name": "Hot chocolate",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-soft-drinks",
+          "title": "Soft Drinks",
+          "items": [
+            {
+              "id": "drinks-soft-drinks-001",
+              "name": "Sodas",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-002",
+              "name": "Still water - 330 ml",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-003",
+              "name": "Still water -750 ml",
+              "description": "",
+              "prices": [
+                "250/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-004",
+              "name": "Sparkling water - 330 ml",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-005",
+              "name": "Sparkling water - 750 ml",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-006",
+              "name": "Lime cordial",
+              "description": "",
+              "prices": [
+                "100/-"
+              ]
+            },
+            {
+              "id": "drinks-soft-drinks-007",
+              "name": "KO Classic African tonic",
+              "description": "",
+              "prices": [
+                "200/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-milk-milkshakes",
+          "title": "Milk & Milkshakes",
+          "items": [
+            {
+              "id": "drinks-milk-milkshakes-001",
+              "name": "Milk per glass - 300ml",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-002",
+              "name": "Espresso shake",
+              "description": "Vanilla ice cream, espresso and milk",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-003",
+              "name": "Amarula shake",
+              "description": "Vanilla ice cream, a shot of amarula cream.",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-004",
+              "name": "Cookies & Cream",
+              "description": "Home-made chocolate cookies, milk and vanilla ice-cream",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-005",
+              "name": "Blueberry shake",
+              "description": "Vanilla ice cream, Blueberries & fresh milk",
+              "prices": [
+                "900/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-006",
+              "name": "Mocha shake",
+              "description": "Vanilla ice cream, chocolate sauce, espresso and milk",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-007",
+              "name": "Banana shake",
+              "description": "Banana, vanilla icecream and milk.",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-008",
+              "name": "Mango shake",
+              "description": "Mango juice and vanilla icecream",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-009",
+              "name": "Chocolate",
+              "description": "Chocolate ice cream & Fresh milk",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-010",
+              "name": "Vanilla",
+              "description": "Vanilla ice cream & fresh milk",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-milk-milkshakes-011",
+              "name": "Strawberry",
+              "description": "Strawberry ice cream and Fresh milk",
+              "prices": [
+                "600/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-smoothies",
+          "title": "Smoothies",
+          "items": [
+            {
+              "id": "drinks-smoothies-001",
+              "name": "Strawberry",
+              "description": "strawberry fruits and vanilla yoghurt",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-002",
+              "name": "Green Island",
+              "description": "Mango, avocado, banana & spinach",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-003",
+              "name": "Tropical Bliss",
+              "description": "Pineapple, mango, banana & orange",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-004",
+              "name": "Mixed Berry",
+              "description": "Vanilla yoghurt, mixed berries fruits",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-005",
+              "name": "Strawberry –Ginger",
+              "description": "Vanilla yoghurt, Strawberries fruits, ginger powder",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-006",
+              "name": "Mango-Kiwi",
+              "description": "Vanilla yoghurt, mango juice and kiwi fruit",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-007",
+              "name": "Banana",
+              "description": "Vanilla yoghurt, banana fruit",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-008",
+              "name": "Mango",
+              "description": "Vanilla yoghurt, mango fruit",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-009",
+              "name": "Tropical",
+              "description": "Vanilla yoghurt, strawberries, banana, mango",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-010",
+              "name": "Red Berry & Celery",
+              "description": "Celery sticks\nBanana\nRed apple\nStrawberries\nMint leaves\nMango juice",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-011",
+              "name": "Red Berry Chia",
+              "description": "Chia seeds\nStrawberries\nBanana\nRed apple\nMango juice",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-smoothies-012",
+              "name": "Blueberry smoothie",
+              "description": "Fresh blueberries with vanilla yoghurt",
+              "prices": [
+                "600/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-fresh-fruit-juices",
+          "title": "Fresh Fruit Juices",
+          "items": [
+            {
+              "id": "drinks-fresh-fruit-juices-001",
+              "name": "Fresh Fruit Juices",
+              "description": "Choice of apple, mango, passion, tree tomato or mixed cocktail",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-fresh-fruit-juices-002",
+              "name": "Orange",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "drinks-fresh-fruit-juices-003",
+              "name": "Lemon & Ginger",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-fresh-fruit-juices-004",
+              "name": "Orange & Beetroot",
+              "description": "",
+              "prices": [
+                "500/-"
+              ]
+            },
+            {
+              "id": "drinks-fresh-fruit-juices-005",
+              "name": "Mango Tango (mango & pineapple)",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-fresh-fruit-juices-006",
+              "name": "Pineapple Mint",
+              "description": "",
+              "prices": [
+                "500/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-mocktails",
+          "title": "Mocktails",
+          "items": [
+            {
+              "id": "drinks-mocktails-001",
+              "name": "Clarity",
+              "description": "Apple juice & ginger ale",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-mocktails-002",
+              "name": "Shirley Temple",
+              "description": "Fresh lime juice, grenadine syrup & sprite",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-mocktails-003",
+              "name": "Virgin Mary",
+              "description": "Tomato juice, Worcestershire sauce, horseradish, Tabasco",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-mocktails-004",
+              "name": "Limeade",
+              "description": "Lime juice & soda water",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "drinks-mocktails-005",
+              "name": "Virgin Mojito",
+              "description": "Lime juice, mint leaves & soda water",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drinks-frappes",
+          "title": "Frappes",
+          "items": [
+            {
+              "id": "drinks-frappes-001",
+              "name": "Passion frappe",
+              "description": "Passion juice, simple syrup blend with ice",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "drinks-frappes-002",
+              "name": "Mango frappe",
+              "description": "Mango juice, simple syrup blend with ice",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "drinks-frappes-003",
+              "name": "Coffee frappe black",
+              "description": "Espresso, blend with ice",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "drinks-frappes-004",
+              "name": "Coffee frappee white",
+              "description": "Espresso, milk blend with ice",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AlcoholicBeverages",
+      "title": "Alcoholic Beverages",
+      "navLabel": "Alcoholic Beverages",
+      "image": null,
+      "categories": [
+        {
+          "id": "alcoholicbeverages-cocktails",
+          "title": "Cocktails",
+          "items": [
+            {
+              "id": "alcoholicbeverages-cocktails-001",
+              "name": "Sangria",
+              "description": "Spanish red wine, orange juice, brandy, fresh fruit",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-002",
+              "name": "Pimms cocktail",
+              "description": "Pimms No. 1, gingerale, soda water",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-003",
+              "name": "Mojito",
+              "description": "Double white rum, lime, simple syrup, mint leaves, soda water",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-004",
+              "name": "Margarita",
+              "description": "Triple sec, tequila, fresh lime juice blended with ice",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-005",
+              "name": "Classic martini",
+              "description": "Single vodka or gin, on the rocks or shaken, dry Vermouth",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-006",
+              "name": "Bloody Mary",
+              "description": "Vodka, Worcestershire sauce, horseradish, Tabasco",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-007",
+              "name": "Mimosa",
+              "description": "Orange juice, sparkling wine",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-008",
+              "name": "Caipirina",
+              "description": "Vodka, lime juice, brown sugar, honey",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-009",
+              "name": "Moscow Mule",
+              "description": "Vodka, lime juice, sugar syrup, ginger beer",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-010",
+              "name": "Tequila sunrise",
+              "description": "Tequila, orange juice, grenadine syrup",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-011",
+              "name": "Passion Mojito",
+              "description": "White rum, lime, simple syrup, mint, passion juice",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-012",
+              "name": "Sweet Manhattan",
+              "description": "Bourbon whisky, Martini Rosso, garnish with lemon twist",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-013",
+              "name": "Amanyara Mojito",
+              "description": "White rum, lime juice, simple syrup, mint leaves and prosecco",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-014",
+              "name": "Pomegranate Margartia",
+              "description": "Tequila, pomegranate juice, lime juice and simple syrup.",
+              "prices": [
+                "800/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cocktails-015",
+              "name": "Royal tea",
+              "description": "Gin, earl grey tea, lime juice & simple syrup.",
+              "prices": [
+                "700/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-aperitifs",
+          "title": "Aperitifs",
+          "items": [
+            {
+              "id": "alcoholicbeverages-aperitifs-001",
+              "name": "Pimms",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-002",
+              "name": "Campari",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-003",
+              "name": "Martini Rosso, Martini Bianco, Martini Dry (Vermouth)",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-004",
+              "name": "Captain Morgan Rum",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-005",
+              "name": "Myers Rum",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-006",
+              "name": "Bacardi Rum",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-007",
+              "name": "Camino Gold or Silver Tequila",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-008",
+              "name": "Jose Cuervo Gold Tequila",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-009",
+              "name": "Tequila Patron",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-010",
+              "name": "Fernet Branca",
+              "description": "per tot",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-aperitifs-011",
+              "name": "Apperol",
+              "description": "per tot",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-cognacs-brandy",
+          "title": "Cognacs & Brandy",
+          "items": [
+            {
+              "id": "alcoholicbeverages-cognacs-brandy-001",
+              "name": "Rémy Martin",
+              "description": "per tot",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cognacs-brandy-002",
+              "name": "Hennessy",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-cognacs-brandy-003",
+              "name": "Viceroy",
+              "description": "per tot",
+              "prices": [
+                "300/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-whiskies",
+          "title": "Whiskies",
+          "items": [
+            {
+              "id": "alcoholicbeverages-whiskies-001",
+              "name": "Canadian Club",
+              "description": "per tot",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-002",
+              "name": "Famous Grouse",
+              "description": "per tot",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-003",
+              "name": "Glenfiddich 12yrs",
+              "description": "per tot",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-004",
+              "name": "Glenfiddich 15yrs",
+              "description": "per tot",
+              "prices": [
+                "750/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-005",
+              "name": "Glenfiddich 18yrs",
+              "description": "per tot",
+              "prices": [
+                "850/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-006",
+              "name": "Glenlivet 12yrs",
+              "description": "per tot",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-007",
+              "name": "Glenlivet 15yrs",
+              "description": "per tot",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-008",
+              "name": "Glenmorangie",
+              "description": "per tot",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-009",
+              "name": "Jack Daniel’s",
+              "description": "per tot",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-010",
+              "name": "Jameson Irish Whisky",
+              "description": "per tot",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-011",
+              "name": "Jim Beam",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-012",
+              "name": "Johnny Walker Red Label",
+              "description": "per tot",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-013",
+              "name": "Johnny Walker Black Label",
+              "description": "per tot",
+              "prices": [
+                "550/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-014",
+              "name": "Macallan Single Malt",
+              "description": "",
+              "prices": [
+                "700/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-whiskies-015",
+              "name": "Singleton Single Malt",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-vodka",
+          "title": "Vodka",
+          "items": [
+            {
+              "id": "alcoholicbeverages-vodka-001",
+              "name": "Smirnoff",
+              "description": "per tot",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-002",
+              "name": "Absolut",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-003",
+              "name": "Absolut Vanilla",
+              "description": "per tot",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-004",
+              "name": "Imperial",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-005",
+              "name": "Grey goose",
+              "description": "per tot",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-006",
+              "name": "Tito's Handmade",
+              "description": "per tot",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-vodka-007",
+              "name": "Beluga",
+              "description": "per tot",
+              "prices": [
+                "450/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-gin",
+          "title": "Gin",
+          "items": [
+            {
+              "id": "alcoholicbeverages-gin-001",
+              "name": "Tanqueray",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-gin-002",
+              "name": "Hendrick’s",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-gin-003",
+              "name": "Bombay Sapphire",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-gin-004",
+              "name": "Gordon’s",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-liqueurs",
+          "title": "Liqueurs",
+          "items": [
+            {
+              "id": "alcoholicbeverages-liqueurs-001",
+              "name": "Cointreau",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-002",
+              "name": "Amaretto",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-003",
+              "name": "Drambuie",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-004",
+              "name": "Bailey’s Cream",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-005",
+              "name": "Kahlua",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-006",
+              "name": "Grand Manier",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-007",
+              "name": "Southern Comfort",
+              "description": "",
+              "prices": [
+                "350/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-008",
+              "name": "Fernet Branca",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-009",
+              "name": "Malibu",
+              "description": "",
+              "prices": [
+                "300/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-liqueurs-010",
+              "name": "Jagermeister",
+              "description": "",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-red-wine",
+          "title": "Red Wine",
+          "items": [
+            {
+              "id": "alcoholicbeverages-red-wine-001",
+              "name": "House red (Italy) by the glass only",
+              "description": "Servings by glass, 150ml",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-002",
+              "name": "Mandrarossa Nero D’Avola (Italy) by bottle",
+              "description": "Servings by glass, 150ml 850/-",
+              "prices": [
+                "4,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-003",
+              "name": "Valpolicella Ripassa (Italy) by bottle",
+              "description": "Sold by the bottle only.",
+              "prices": [
+                "9,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-004",
+              "name": "Mandrarosa Syrah (Italy)",
+              "description": "Servings by glass, 150ml 800/-",
+              "prices": [
+                "4000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-005",
+              "name": "Bottega Vinai Carbs (Italy)",
+              "description": "Servings by glass, 150ml 1,000/-",
+              "prices": [
+                "5,000"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-006",
+              "name": "Planeta Merlot (Italy)",
+              "description": "Sold by the bottle only.",
+              "prices": [
+                "8,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-007",
+              "name": "Valpolicella superior (Italy)",
+              "description": "By bottle only",
+              "prices": [
+                "3,800/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-red-wine-008",
+              "name": "La Sagreta",
+              "description": "Servings by glass, 150ml 800/-",
+              "prices": [
+                "4,000/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-rose",
+          "title": "Rosé",
+          "items": [
+            {
+              "id": "alcoholicbeverages-rose-001",
+              "name": "San Vigilio pinot grigio blush (Italy)",
+              "description": "Servings by glass, 150ml 700/-",
+              "prices": [
+                "3,500/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-white-wine",
+          "title": "White Wine",
+          "items": [
+            {
+              "id": "alcoholicbeverages-white-wine-001",
+              "name": "House white (Italy) by glass only",
+              "description": "Servings by glass only",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-002",
+              "name": "Spier Chardonnay (South Africa) by glass",
+              "description": "",
+              "prices": [
+                "650/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-003",
+              "name": "Spier Chardonnay (South Africa) by bottle",
+              "description": "",
+              "prices": [
+                "3,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-004",
+              "name": "Leleshwa (Kenya) by glass",
+              "description": "",
+              "prices": [
+                "550/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-005",
+              "name": "Leleshwa (Kenya) by bottle",
+              "description": "",
+              "prices": [
+                "2,500/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-006",
+              "name": "Bottega Vinai Sauvignon (Italy) by glass",
+              "description": "",
+              "prices": [
+                "1,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-007",
+              "name": "Bottega Vinai Sauvignon (Italy) by bottle",
+              "description": "",
+              "prices": [
+                "5,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-008",
+              "name": "Mastri (Italy) by bottle",
+              "description": "",
+              "prices": [
+                "3,500/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-009",
+              "name": "Mastri (Italy) by glass",
+              "description": "",
+              "prices": [
+                "750/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-010",
+              "name": "Settasoli Chardonnay by bottle",
+              "description": "",
+              "prices": [
+                "3,500/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-white-wine-011",
+              "name": "Settasoli chardonnay by glass",
+              "description": "",
+              "prices": [
+                "750/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco",
+          "title": "Champagne & Sparkling Wines/Prosecco",
+          "items": [
+            {
+              "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-001",
+              "name": "Prosecco – Cavit – by the glass only",
+              "description": "",
+              "prices": [
+                "850/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-002",
+              "name": "Prosecco- Cavit (Italy) by bottle",
+              "description": "",
+              "prices": [
+                "4,500/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-003",
+              "name": "Prosecco – Bepin D’Eto (Italy) by bottle only",
+              "description": "",
+              "prices": [
+                "8,000/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-champagne-sparkling-wines-prosecco-004",
+              "name": "Moet Chandon",
+              "description": "by bottle only",
+              "prices": [
+                "18,000/-"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alcoholicbeverages-beer",
+          "title": "Beer",
+          "items": [
+            {
+              "id": "alcoholicbeverages-beer-001",
+              "name": "Local beer",
+              "description": "Tusker, Tusker light, Tusker Malt, Guinness, White Cap, White Cap Light, Pilsner.",
+              "prices": [
+                "400/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-beer-002",
+              "name": "West coast IPA",
+              "description": "The American classic, 500ml strong beer.",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-beer-003",
+              "name": "American Pale Ale",
+              "description": "The American classic, medium beer",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-beer-004",
+              "name": "Imported beer",
+              "description": "Heineken, Corona Extra",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-beer-005",
+              "name": "Craft beer",
+              "description": "Bilashaka",
+              "prices": [
+                "450/-"
+              ]
+            },
+            {
+              "id": "alcoholicbeverages-beer-006",
+              "name": "Cider",
+              "description": "KO pineapple & mint, KO mango & ginger, KO passion fruit & lime, KO lime & ginger",
+              "prices": [
+                "400/-"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Cigarettes",
+      "title": "Cigarettes",
+      "navLabel": "Cigarettes",
+      "image": null,
+      "categories": [
+        {
+          "id": "cigarettes-cigarettes",
+          "title": "Cigarettes",
+          "items": [
+            {
+              "id": "cigarettes-cigarettes-001",
+              "name": "Dunhill Switch",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "cigarettes-cigarettes-002",
+              "name": "Embassy Lights",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            },
+            {
+              "id": "cigarettes-cigarettes-003",
+              "name": "Embassy Kings",
+              "description": "",
+              "prices": [
+                "600/-"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

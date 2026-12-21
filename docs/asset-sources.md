@@ -79,3 +79,8 @@ WebP versions of the event section images are used for fast loading; original as
 ## Event enquiry pages — Ver-0.006
 
 Published form details and options from /private-function, /private-cocktail-function and /newpage on the original site. Each new banner reuses the corresponding original event-type photograph already bundled and optimised in Ver-0.005. No additional photographs or external assets.
+
+## Ver-0.008 — Menu
+- `public/images/menu/breakfast.webp` — original Menu page breakfast photograph (`Eggs-579w.png`).
+- `public/images/menu/lunch.webp` — original Menu page lunch photograph (`0G9A4029-546w.jpg`).
+- Both sourced from the existing River Café menu page on 21 December 2026 and converted to WebP. Existing local beverage photograph is reused.
