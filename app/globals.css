@@ -232,3 +232,232 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green-dark); ou
 @media (prefers-reduced-motion: reduce) {
   .coming-soon-home { transition: none; }
 }
+
+/* Gallery — a responsive masonry of the original photographs. */
+.gallery-section { background: #fff; padding-top: 54px; }
+.gallery-inner { max-width: 1380px; }
+.gallery-inner > h1 {
+  color: var(--text);
+  font-size: clamp(36px, 4.1vw, 52px);
+  font-weight: 400;
+  line-height: 1.16;
+  text-align: center;
+  letter-spacing: -.035em;
+  margin: 0 0 36px;
+}
+.gallery-inner > h1::after {
+  content: "";
+  display: block;
+  width: 46px;
+  height: 2px;
+  background: var(--brand-green);
+  margin: 22px auto 0;
+}
+.gallery-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 16px;
+  margin-bottom: 25px;
+}
+.gallery-filters { display: flex; flex-wrap: wrap; gap: 9px; }
+.gallery-filters button {
+  padding: 9px 18px;
+  min-height: 42px;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #48564e;
+  background: #fff;
+  border: 1px solid #d7ded8;
+  border-radius: 50px;
+  transition: border-color .18s, background .18s, color .18s;
+}
+.gallery-filters button[aria-pressed="true"] {
+  background: var(--green-dark);
+  color: #fff;
+  border-color: var(--green-dark);
+}
+.gallery-filters button:not([aria-pressed="true"]):hover {
+  border-color: var(--green-dark);
+  color: var(--green-dark);
+  background: #f6f9f6;
+}
+.gallery-count { margin: 0; font-size: 15px; color: var(--muted); font-weight: 400; white-space: nowrap; }
+.gallery-masonry { columns: 3; column-gap: 16px; }
+.gallery-photo {
+  display: inline-block;
+  vertical-align: top;
+  width: 100%;
+  border: 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  padding: 0;
+  margin: 0 0 16px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #e7eae5;
+  text-align: left;
+  line-height: 0;
+  cursor: zoom-in;
+}
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform .28s ease;
+}
+.gallery-photo:hover img { transform: scale(1.024); }
+.gallery-photo-expand {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,.78);
+  border-radius: 50%;
+  background: rgba(16,28,20,.62);
+  color: white;
+  font-size: 26px;
+  line-height: 1;
+  font-weight: 300;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .18s, transform .18s;
+  pointer-events: none;
+}
+.gallery-photo:hover .gallery-photo-expand,
+.gallery-photo:focus-visible .gallery-photo-expand {
+  opacity: 1;
+  transform: translateY(0);
+}
+.gallery-photo:focus-visible { outline-offset: -4px; }
+.gallery-mailing { text-align: center; background: var(--soft); }
+.gallery-mailing-inner { max-width: 760px; }
+.gallery-mailing h2 {
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 400;
+  line-height: 1.25;
+  margin: 0 0 19px;
+}
+.gallery-mailing p { margin: 0 0 25px; font-size: 18px; line-height: 1.7; }
+.gallery-mailing-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  padding: 10px 26px;
+  background: var(--green-dark);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 4px;
+}
+.gallery-mailing-link:hover { background: #065d34; }
+body:has(.gallery-viewer[open]) { overflow: hidden; }
+.gallery-viewer {
+  position: fixed;
+  inset: 0;
+  border: 0;
+  margin: 0;
+  padding: clamp(12px, 2.5vw, 32px);
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: #17211c;
+  color: #f8faf8;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.gallery-viewer::backdrop { background: #17211c; }
+.gallery-viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 13px;
+}
+.viewer-top { display: flex; justify-content: space-between; align-items: center; gap: 15px; }
+.viewer-counter { font-size: 15px; font-weight: 400; color: #e2e7e2; font-variant-numeric: tabular-nums; padding-left: 5px; }
+.viewer-button {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  padding: 0 0 3px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.07);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.38);
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 300;
+}
+.viewer-button:hover { background: rgba(255,255,255,.17); }
+.viewer-button:focus-visible { outline-color: #fff; }
+.viewer-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+.viewer-image {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.viewer-bottom {
+  display: grid;
+  grid-template-columns: 45px minmax(0,1fr) 45px;
+  align-items: center;
+  width: min(100%, 800px);
+  margin: 0 auto;
+  gap: 12px;
+}
+.viewer-caption {
+  text-align: center;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #e2e7e2;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1700px) {
+  .gallery-masonry { columns: 4; }
+}
+@media (max-width: 959px) {
+  .gallery-section { padding-top: 40px; }
+  .gallery-masonry { columns: 3; column-gap: 13px; }
+  .gallery-photo { margin-bottom: 13px; border-radius: 6px; }
+  .gallery-inner > h1 { margin-bottom: 28px; }
+}
+@media (max-width: 599px) {
+  .gallery-section { padding: 35px 16px 36px; }
+  .gallery-inner > h1 { font-size: 36px; }
+  .gallery-controls { gap: 11px; justify-content: center; margin-bottom: 20px; }
+  .gallery-filters { justify-content: center; gap: 7px; }
+  .gallery-filters button { font-size: 14px; min-height: 39px; padding: 7px 13px; }
+  .gallery-count { font-size: 14px; flex-basis: 100%; text-align: center; }
+  .gallery-masonry { columns: 2; column-gap: 10px; }
+  .gallery-photo { margin-bottom: 10px; border-radius: 5px; }
+  .gallery-photo-expand { right: 7px; bottom: 7px; width: 29px; height: 29px; font-size: 21px; opacity: 1; transform: none; }
+  .gallery-mailing p { font-size: 17px; }
+  .viewer-caption { font-size: 13px; }
+  .viewer-bottom { gap: 8px; }
+}
+@media (hover: none) {
+  .gallery-photo-expand { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-photo img, .gallery-photo-expand, .gallery-filters button { transition: none; }
+}

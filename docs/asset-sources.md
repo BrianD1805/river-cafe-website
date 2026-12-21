@@ -18,3 +18,30 @@ The images in public/images are the cafe's original published assets copied for 
 | event-evening.jpeg | WhatsApp Image 2018-09-27 at 12.38.34 PM-e0db2ee2-1920w.jpeg |
 
 Ubuntu is bundled locally by @fontsource/ubuntu (Ubuntu Font License).
+
+## Gallery — Ver-0.003
+
+All 20 published entries from https://www.therivercafekenya.com/gallery, in original order. The original JPEG files are preserved byte for byte; WebP thumbnails are resized for performance, without cropping or altering the photographic content. Entries 14 and 20 are identical in the original site and are intentionally both retained.
+
+| Local file | Original filename | Dimensions |
+|---|---|---|
+| gallery-01.jpg | 0G9A9234-1920w.jpg | 1500 × 1000 |
+| gallery-02.jpg | 0G9A9239-1920w.jpg | 667 × 1000 |
+| gallery-03.jpg | 0G9A9221-1920w.jpg | 667 × 1000 |
+| gallery-04.jpg | 0G9A9220-1920w.jpg | 1500 × 1000 |
+| gallery-05.jpg | 0G9A3690-1920w.jpg | 1920 × 2880 |
+| gallery-06.jpg | 0G9A3730-1920w.jpg | 1920 × 2880 |
+| gallery-07.jpg | 0G9A9227-1920w.jpg | 1500 × 1000 |
+| gallery-08.jpg | WhatsApp+Image+2018-10-29+at+2.23.52+PM-1920w.jpeg | 1280 × 622 |
+| gallery-09.jpg | WhatsApp+Image+2018-10-29+at+2.23.49+PM-1920w.jpeg | 622 × 1280 |
+| gallery-10.jpg | WhatsApp+Image+2018-10-29+at+2.23.51+PM+%281%29-1920w.jpeg | 622 × 1280 |
+| gallery-11.jpg | WhatsApp+Image+2018-10-29+at+2.23.43+PM-1920w.jpeg | 1280 × 622 |
+| gallery-12.jpg | WhatsApp+Image+2018-10-29+at+2.23.47+PM-1920w.jpeg | 1280 × 622 |
+| gallery-13.jpg | WhatsApp+Image+2018-10-29+at+2.23.48+PM-1920w.jpeg | 1280 × 622 |
+| gallery-14.jpg | 0G9A3815-1920w.jpg | 1920 × 2880 |
+| gallery-15.jpg | WhatsApp+Image+2018-10-29+at+2.53.45+PM-1920w.jpeg | 1280 × 622 |
+| gallery-16.jpg | 0G9A3741-1920w.jpg | 1920 × 2880 |
+| gallery-17.jpg | WhatsApp+Image+2018-10-29+at+2.53.43+PM-1920w.jpeg | 622 × 1280 |
+| gallery-18.jpg | 0G9A6354-1920w.jpg | 1920 × 2880 |
+| gallery-19.jpg | 0G9A6334-1920w.jpg | 1920 × 1280 |
+| gallery-20.jpg | 0G9A3815-bfaebc65-1920w.jpg | 1920 × 2880 |

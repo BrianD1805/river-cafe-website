@@ -1,0 +1,222 @@
+[
+  {
+    "id": "gallery-01",
+    "category": "The Café",
+    "alt": "A group of people are sitting at tables in a restaurant",
+    "src": "/images/gallery/gallery-01.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-01.webp",
+    "width": 1500,
+    "height": 1000,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 507
+  },
+  {
+    "id": "gallery-02",
+    "category": "The Café",
+    "alt": "A wooden table and chairs are sitting on a deck in the woods",
+    "src": "/images/gallery/gallery-02.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-02.webp",
+    "width": 667,
+    "height": 1000,
+    "thumbnailWidth": 667,
+    "thumbnailHeight": 1000
+  },
+  {
+    "id": "gallery-03",
+    "category": "The Café",
+    "alt": "There are many tables and chairs in the restaurant",
+    "src": "/images/gallery/gallery-03.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-03.webp",
+    "width": 667,
+    "height": 1000,
+    "thumbnailWidth": 667,
+    "thumbnailHeight": 1000
+  },
+  {
+    "id": "gallery-04",
+    "category": "The Café",
+    "alt": "A restaurant with tables and chairs on a deck overlooking a forest",
+    "src": "/images/gallery/gallery-04.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-04.webp",
+    "width": 1500,
+    "height": 1000,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 507
+  },
+  {
+    "id": "gallery-05",
+    "category": "Food & Drink",
+    "alt": "A plate of food with eggs, potatoes and tomatoes on a table",
+    "src": "/images/gallery/gallery-05.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-05.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-06",
+    "category": "Food & Drink",
+    "alt": "A bowl of granola with yogurt and fruit on a table",
+    "src": "/images/gallery/gallery-06.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-06.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-07",
+    "category": "The Café",
+    "alt": "A restaurant with tables and chairs and a bar in the background",
+    "src": "/images/gallery/gallery-07.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-07.webp",
+    "width": 1500,
+    "height": 1000,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 507
+  },
+  {
+    "id": "gallery-08",
+    "category": "Outdoors",
+    "alt": "A group of picnic tables and umbrellas in a lush green yard",
+    "src": "/images/gallery/gallery-08.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-08.webp",
+    "width": 1280,
+    "height": 622,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 369
+  },
+  {
+    "id": "gallery-09",
+    "category": "Outdoors",
+    "alt": "A statue of a giraffe eating leaves from a tree in a field",
+    "src": "/images/gallery/gallery-09.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-09.webp",
+    "width": 622,
+    "height": 1280,
+    "thumbnailWidth": 544,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-10",
+    "category": "The Café",
+    "alt": "A blackboard with a menu on it is sitting on a wooden floor",
+    "src": "/images/gallery/gallery-10.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-10.webp",
+    "width": 622,
+    "height": 1280,
+    "thumbnailWidth": 544,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-11",
+    "category": "Outdoors",
+    "alt": "A row of tables and chairs in the middle of a forest",
+    "src": "/images/gallery/gallery-11.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-11.webp",
+    "width": 1280,
+    "height": 622,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 369
+  },
+  {
+    "id": "gallery-12",
+    "category": "Outdoors",
+    "alt": "A picnic area with tables and umbrellas in the grass",
+    "src": "/images/gallery/gallery-12.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-12.webp",
+    "width": 1280,
+    "height": 622,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 369
+  },
+  {
+    "id": "gallery-13",
+    "category": "Outdoors",
+    "alt": "A wooden playground is sitting in the middle of a forest",
+    "src": "/images/gallery/gallery-13.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-13.webp",
+    "width": 1280,
+    "height": 622,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 369
+  },
+  {
+    "id": "gallery-14",
+    "category": "Food & Drink",
+    "alt": "A grilled sandwich with french fries on a white plate",
+    "src": "/images/gallery/gallery-14.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-14.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-15",
+    "category": "Food & Drink",
+    "alt": "A coffee machine is sitting on a counter in a restaurant",
+    "src": "/images/gallery/gallery-15.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-15.webp",
+    "width": 1280,
+    "height": 622,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 369
+  },
+  {
+    "id": "gallery-16",
+    "category": "Food & Drink",
+    "alt": "A stack of pancakes with berry sauce and whipped cream on a white plate",
+    "src": "/images/gallery/gallery-16.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-16.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-17",
+    "category": "Food & Drink",
+    "alt": "A coffee roaster is sitting in a room next to a coffee grinder",
+    "src": "/images/gallery/gallery-17.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-17.webp",
+    "width": 622,
+    "height": 1280,
+    "thumbnailWidth": 544,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-18",
+    "category": "Food & Drink",
+    "alt": "A cup of cappuccino and a cookie on a saucer on a wooden table",
+    "src": "/images/gallery/gallery-18.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-18.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  },
+  {
+    "id": "gallery-19",
+    "category": "Food & Drink",
+    "alt": "A white plate topped with fried fish and french fries",
+    "src": "/images/gallery/gallery-19.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-19.webp",
+    "width": 1920,
+    "height": 1280,
+    "thumbnailWidth": 760,
+    "thumbnailHeight": 507
+  },
+  {
+    "id": "gallery-20",
+    "category": "Food & Drink",
+    "alt": "A grilled cheese sandwich with french fries on a white plate",
+    "src": "/images/gallery/gallery-20.jpg",
+    "thumbnail": "/images/gallery/thumbs/gallery-20.webp",
+    "width": 1920,
+    "height": 2880,
+    "thumbnailWidth": 747,
+    "thumbnailHeight": 1120
+  }
+]

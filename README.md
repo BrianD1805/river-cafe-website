@@ -1,21 +1,23 @@
-# The River Café — Ver-0.002.1
+# The River Café — Ver-0.003
 
-Internal Coming Soon pages. Approved Ver-0.002 home page design, content, original client photography and common site shell are preserved.
+Gallery Page Design. The approved Home page, shared header/sidebar and footer are unchanged. All remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
-- All links within the site remain on the preview domain. Eleven dedicated pages are implemented for Menu, Gallery, Contact, Events, Tea & Coffee, Friends Of Karura Forest, Catering, Cocktail, À la carte, Dog Policy and Playground Safety.
-- Each pending page has its own URL, branded Coming Soon panel, and a Back to Home link. All pages use the shared sidebar/mobile navigation and footer.
-- The original menu category hash targets Breakfast, Lunch and Drinks are retained on the pending menu.
-- External social media and website designer links are unchanged.
-- Search indexing remains disabled. The new site is a public preview, not a protected site.
-- No real menu content, admin system or database is implemented yet.
+- All 20 entries from the existing Gallery page (the original photographs, including the original duplicate sandwich image).
+- Responsive masonry layout preserves each photograph's natural proportions.
+- All photos / The Café / Food & Drink / Outdoors filters; All photos shown by default.
+- Full-screen native-dialog viewer displays original locally bundled JPEGs without cropping; arrow keys, buttons, escape, swipe and focus restoration.
+- Resized WebP thumbnails for efficient loading, with original JPEG files retained.
+- Retains the original mailing list link, opening separately.
+- Development search indexing remains disabled. The new site is a public preview, not a protected site.
+- No change to the menu or admin system; develop those together last.
 
 ## Verification
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.002.1, the npm semver is 0.2.1.
+The version display identifier is 0.003, the npm semver is 0.3.0.
 
 ## Deploy
 Push main to GitHub, and Netlify builds automatically. Do not change the existing domain or DNS until all pages have been migrated and approved.
 
 ## Further work
-Build and approve each non-menu page individually, replacing its ComingSoon implementation. Retain the existing URLs. Develop the Menu page last in coordination with a secure /admin within this same project, including menu item management and weekly specials management. No separate website.
+Build and approve each remaining non-menu page individually, replacing its Coming Soon implementation. Retain existing URLs. Develop the Menu page last in coordination with a secure /admin within this same project.
