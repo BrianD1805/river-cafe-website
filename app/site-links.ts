@@ -27,7 +27,7 @@ export const menuHighlights = [
 ];
 
 export const events = [
-  { title: "Catering", description: "We cater for events between 25 and 150 people seated.", path: "/private-function", image: "/images/catering.jpg", alt: "Catering at The River Café" },
-  { title: "Cocktail", description: "Standing cocktail event up to 450 people.", path: "/private-cocktail-function", image: "/images/cocktail.jpg", alt: "Cocktail event at The River Café" },
-  { title: "À la carte", description: "À la carte 80 maximum.", path: "/newpage", image: "/images/a-la-carte.jpg", alt: "À la carte event at The River Café" },
+  { title: "Catering", description: "We cater for events between 25 and 150 people seated.", path: "/events", image: "/images/catering.jpg", alt: "Catering at The River Café" },
+  { title: "Cocktail", description: "Standing cocktail event up to 450 people.", path: "/events", image: "/images/cocktail.jpg", alt: "Cocktail event at The River Café" },
+  { title: "À la carte", description: "À la carte 80 maximum.", path: "/events", image: "/images/a-la-carte.jpg", alt: "À la carte event at The River Café" },
 ];

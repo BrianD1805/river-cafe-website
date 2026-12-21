@@ -25,8 +25,11 @@ test("original cafe photography and logo are bundled locally", () => {
 
 test("all original navigation and linked menu/event paths remain available", () => {
   const source = read("app/site-links.ts");
-  for (const path of ["/menu", "/gallery", "/contact", "/events", "/our-tea-and-coffee", "/fkf", "/menu#Breakfast", "/menu#Lunch", "/menu#Drinks", "/private-function", "/private-cocktail-function", "/newpage"])
+  for (const path of ["/menu", "/gallery", "/contact", "/events", "/our-tea-and-coffee", "/fkf", "/menu#Breakfast", "/menu#Lunch", "/menu#Drinks"])
     assert.ok(source.includes(`"${path}"`), path);
+  const home = read("app/page.tsx");
+  assert.equal([...source.matchAll(/path: "\/events", image:/g)].length, 3);
+  assert.match(home, /key=\{item.title\} className="image-card event-card"/);
   const footer = read("app/components/site-footer.tsx");
   assert.match(footer, /dog-policy/);
   assert.match(footer, /playground-safety/);

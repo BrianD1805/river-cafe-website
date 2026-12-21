@@ -75,3 +75,7 @@ The desktop live gallery uses two mirrored asymmetric groups with a 40/30/30 and
 | events-a-la-carte.jpg | 0G9A4626-2880w.jpg |
 
 WebP versions of the event section images are used for fast loading; original assets remain unchanged.
+
+## Event enquiry pages — Ver-0.006
+
+Published form details and options from /private-function, /private-cocktail-function and /newpage on the original site. Each new banner reuses the corresponding original event-type photograph already bundled and optimised in Ver-0.005. No additional photographs or external assets.

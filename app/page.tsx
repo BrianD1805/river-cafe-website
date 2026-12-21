@@ -53,7 +53,7 @@ export default function Home() {
           <p className="events-intro">We have what it takes to host your event</p>
           <div className="event-list">
             {events.map(item => (
-              <a href={siteHref(item.path)} key={item.path} className="image-card event-card">
+              <a href={siteHref(item.path)} key={item.title} className="image-card event-card">
                 <div className="event-image">
                   <Image src={item.image} alt={item.alt} fill unoptimized sizes="(max-width: 959px) 92vw, 74vw" />
                 </div>

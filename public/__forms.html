@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
-  <title>Contact form</title>
+  <title>River Café forms</title>
 </head>
 <body>
   <!-- Static form definition for Netlify Forms detection with the Next.js runtime. -->
@@ -14,6 +14,105 @@
     <input name="phone" type="tel">
     <input name="email" type="email">
     <textarea name="message"></textarea>
+  </form>
+
+  <form name="event-catering" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="event-catering">
+    <input name="bot-field" type="text">
+    <input name="name" type="text">
+    <input name="phone" type="tel">
+    <input name="email" type="email">
+    <select name="event-type">
+      <option>Corporate</option>
+      <option>Diplomatic</option>
+      <option>Product Launch</option>
+      <option>Private Party</option>
+      <option>Other</option>
+    </select>
+    <input name="guest-count" type="number">
+    <input name="event-date" type="date">
+    <select name="start-time">
+      <option>6:30 pm</option>
+      <option>7:00 pm</option>
+      <option>7:30 pm</option>
+      <option>8:00 pm</option>
+      <option>8:30 pm</option>
+      <option>9:00 pm</option>
+    </select>
+    <select name="finish-time">
+      <option>9:00 pm</option>
+      <option>10:00 pm</option>
+      <option>11:00 pm</option>
+      <option>12:00 am (next day)</option>
+      <option>1:00 am (next day)</option>
+    </select>
+    <textarea name="more-info"></textarea>
+  </form>
+
+  <form name="event-cocktail" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="event-cocktail">
+    <input name="bot-field" type="text">
+    <input name="name" type="text">
+    <input name="phone" type="tel">
+    <input name="email" type="email">
+    <select name="event-type">
+      <option>Corporate</option>
+      <option>Diplomatic</option>
+      <option>Product Launch</option>
+      <option>Private Party</option>
+      <option>Other</option>
+    </select>
+    <input name="guest-count" type="number">
+    <input name="event-date" type="date">
+    <select name="start-time">
+      <option>6:30 pm</option>
+      <option>7:00 pm</option>
+      <option>7:30 pm</option>
+      <option>8:00 pm</option>
+      <option>8:30 pm</option>
+      <option>9:00 pm</option>
+    </select>
+    <select name="finish-time">
+      <option>9:00 pm</option>
+      <option>10:00 pm</option>
+      <option>11:00 pm</option>
+      <option>12:00 am (next day)</option>
+      <option>1:00 am (next day)</option>
+    </select>
+    <textarea name="more-info"></textarea>
+  </form>
+
+  <form name="event-a-la-carte" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="hidden" name="form-name" value="event-a-la-carte">
+    <input name="bot-field" type="text">
+    <input name="name" type="text">
+    <input name="phone" type="tel">
+    <input name="email" type="email">
+    <select name="event-type">
+      <option>Corporate</option>
+      <option>Diplomatic</option>
+      <option>Product Launch</option>
+      <option>Private Party</option>
+      <option>Other</option>
+    </select>
+    <input name="guest-count" type="number">
+    <input name="event-date" type="date">
+    <select name="start-time">
+      <option>6:30 pm</option>
+      <option>7:00 pm</option>
+      <option>7:30 pm</option>
+      <option>8:00 pm</option>
+      <option>8:30 pm</option>
+      <option>9:00 pm</option>
+    </select>
+    <select name="finish-time">
+      <option>9:00 pm</option>
+      <option>10:00 pm</option>
+      <option>11:00 pm</option>
+      <option>12:00 am (next day)</option>
+      <option>1:00 am (next day)</option>
+    </select>
+    <textarea name="more-info"></textarea>
   </form>
 </body>
 </html>

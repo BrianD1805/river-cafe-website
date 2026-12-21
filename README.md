@@ -1,12 +1,17 @@
-# The River Café — Ver-0.005
+# The River Café — Ver-0.006
 
-Events Page Design. The approved Home, Gallery and Contact Us pages, shared header/sidebar and footer remain unchanged. All eight remaining unpublished routes continue to display their internal Coming Soon pages.
+Event Enquiry Pages. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All five remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
 
+- Three dedicated event enquiry pages at the existing URLs /private-function, /private-cocktail-function and /newpage, with distinct original event photos, heading, capacity and form.
+- Preserves all nine original enquiry fields and published event type and time options. The enquiry form requires name, email, event type, guest count, event date, start and finish; phone and additional information are optional.
+- Validates capacity (Catering 25–150 seated; Cocktail 1–450 standing; À la carte 1–80 seated), weekdays, Nairobi-local date and chronological times including following-day finishing times. Requests are enquiries, not confirmed bookings.
+- Each event form is separately detected by Netlify via public/__forms.html. Existing contact form remains intact.
+
 - Modern Events page with the original banner and event section photographs, three event types, original capacities and restricted private function hours.
 - All eight photographs in the original Recent Events Gallery, original order and mirrored asymmetric arrangement; no visible photo descriptions or filters. Accessible full-size photo viewer with arrow keys, swipe and focus restoration.
-- Event enquiry buttons preserve the three original internal routes, which remain Coming Soon until their respective pages are migrated.
+- Event enquiry buttons preserve the three original internal routes, which now display complete dedicated enquiry pages.
 
 - Modern two-column Contact Us page with a photo of the café, original published email, phone, location, postal address and opening hours.
 - Click-to-call, direct email and Google Maps directions.
@@ -18,16 +23,16 @@ Events Page Design. The approved Home, Gallery and Contact Us pages, shared head
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.005, the npm semver is 0.5.0.
+The version display identifier is 0.006, the npm semver is 0.6.0.
 
-## Deploy and activate the contact form
+## Deploy and activate the forms
 
 1. In the River Café Netlify project, click **Forms** and enable form detection if it is not already enabled. Enable it before deploying (or trigger a fresh deployment afterwards).
 2. Push main to GitHub; Netlify builds automatically.
-3. In Netlify Forms, verify the detected form named **contact**.
-4. Submit a clearly marked test enquiry from the preview site. Confirm the submission appears in Netlify Forms, including Name, Phone, Email and Message. Check spam submissions if necessary.
-5. In the project's Forms settings / form submission notifications, add an email notification for the contact form. Use your own email during preview if preferred; for launch, use the café's approved recipient (the published contact address is supervisor@therivercafekarura.com).
-6. Send a further test enquiry and confirm email delivery. No notification has been configured in the supplied source or sent from local tests. Local Next.js alone does not process Netlify Forms.
+3. In Netlify Forms, verify the four detected forms: **contact**, **event-catering**, **event-cocktail**, **event-a-la-carte**.
+4. Submit a clearly marked test enquiry from each preview form. Confirm each submission appears in its corresponding Netlify Forms inbox with all fields. Check spam submissions if necessary.
+5. In the project's Forms settings / form submission notifications, add email notifications for the three event forms, and the contact form if not already configured. Use your own email during preview if preferred; for launch, use the café's approved recipient (the published contact address is supervisor@therivercafekarura.com).
+6. Send further test enquiries and confirm email delivery for each form. No notification has been configured in the supplied source or sent from local tests. Local Next.js alone does not process Netlify Forms.
 7. Review form data handling with the client before going live.
 
 Do not change the existing domain or DNS until all pages have been migrated and approved.

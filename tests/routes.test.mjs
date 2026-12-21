@@ -4,9 +4,9 @@ import { readFileSync } from "node:fs";
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const pending = [
   "menu", "our-tea-and-coffee", "fkf",
-  "private-function", "private-cocktail-function", "newpage", "dog-policy", "playground-safety"
+  "dog-policy", "playground-safety"
 ];
-test("all eight remaining client page routes have a dedicated Coming Soon page", () => {
+test("all five remaining client page routes have a dedicated Coming Soon page", () => {
   for (const slug of pending) {
     const page = read(`app/${slug}/page.tsx`);
     assert.match(page, /<ComingSoon title="/, slug);

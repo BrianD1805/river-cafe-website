@@ -15,7 +15,7 @@ test("Contact Us retains all published contact details and opening hours", () =>
 
 test("Netlify static form declaration matches client form fields, name, and honeypot", () => {
   const page = read("app/contact/contact-form.tsx");
-  const blueprint = read("public/__forms.html");
+  const blueprint = read("public/__forms.html").match(/<form name="contact"[\s\S]*?<\/form>/)[0];
   assert.match(blueprint, /<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>/);
   assert.match(page, /name="contact"/);
   const names = html => [...html.matchAll(/<(?:input|textarea)\b[^>]*?\bname="([^"]+)"/g)].map(m=>m[1]).sort();
