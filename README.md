@@ -1,8 +1,10 @@
-# The River Café — Ver-0.009.1
+# The River Café — Ver-0.009.2
 
 Menu page. All regular menu sections and the existing weekly specials now have a complete, responsive menu design. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All four remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Ver-0.009.2: completely removed the menu accordions. All main sections stay visible with centred title dividers, original full photographs centred below their titles, and centred wrapping subcategory links underneath. Search still filters regular menu items; the sticky section links and existing direct links remain intact. Weekly Specials styling, menu data, Supabase and admin are unchanged.
 
 - Ver-0.009.1: public menu accordion headers are now text-only. Expanding a section displays the full original photograph (without zooming or clipping) alongside its subcategory links; the mobile layout stacks the photo above the links. Breakfast remains open initially, and search and direct section links retain their existing behaviour. No database or admin changes.
 
@@ -42,7 +44,7 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.009.1, the npm semver is 0.9.1.
+The version display identifier is 0.009.2, the npm semver is 0.9.2.
 
 ## Deploy and activate the forms
 

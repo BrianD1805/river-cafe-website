@@ -12,17 +12,6 @@ function searchable(text: string) {
   return text.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("en-GB");
 }
 
-// Native disclosures provide keyboard/walk-up support. Explicitly reveal the
-// target and its ancestors so deep links also work inside collapsed panels.
-function revealDestination(id: string) {
-  const destination = document.getElementById(id === "Beverages" ? "Drinks" : id);
-  if (!destination) return null;
-  for (let element: HTMLElement | null = destination; element; element = element.parentElement) {
-    if (element instanceof HTMLDetailsElement) element.open = true;
-  }
-  return destination;
-}
-
 // Use the original image dimensions so each photograph keeps its natural
 // proportions, instead of cropping it into a narrow accordion thumbnail.
 const sectionPhotoSizes: Record<string, { width: number; height: number }> = {
@@ -35,25 +24,22 @@ function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
   const categories = group.categories.filter(category => group.categories.length > 1 || category.title !== group.title);
   const photoSize = group.image ? sectionPhotoSizes[group.image] ?? { width: 640, height: 480 } : null;
   return (
-    <details id={group.id} className="rc-menu-group rc-menu-anchor" open={searching || group.id === "Breakfast"}>
-      <summary className="rc-menu-group-header">
-        <span className="rc-menu-group-title">
-          <span className="rc-menu-group-name">{group.title}</span>
-          <span className="rc-menu-chevron" aria-hidden="true" />
-        </span>
-      </summary>
+    <section id={group.id} className="rc-menu-group rc-menu-anchor" aria-labelledby={`${group.id}-title`}>
       {group.id === "Drinks" && <span className="rc-menu-anchor rc-menu-anchor-alias" id="Beverages" aria-hidden="true" />}
+      <header className="rc-menu-group-divider">
+        <h2 id={`${group.id}-title`}>{group.title}</h2>
+      </header>
       {!searching && (group.image || categories.length > 0) && (
-        <div className={`rc-menu-group-intro${group.image ? " rc-menu-group-intro-with-photo" : ""}`}>
+        <div className="rc-menu-group-intro">
           {group.image && photoSize && (
             <div className="rc-menu-group-photo">
-              <Image src={group.image} alt="" width={photoSize.width} height={photoSize.height} sizes="(max-width: 699px) 100vw, 340px" unoptimized />
+              <Image src={group.image} alt="" width={photoSize.width} height={photoSize.height} sizes="(max-width: 599px) 90vw, 460px" unoptimized />
             </div>
           )}
           {categories.length > 0 && (
             <nav className="rc-menu-category-nav" aria-label={`${group.title} categories`}>
               {categories.map((category) => (
-                <a href={`#${category.id}`} key={category.id} onClick={() => revealDestination(category.id)}>{category.title}</a>
+                <a href={`#${category.id}`} key={category.id}>{category.title}</a>
               ))}
             </nav>
           )}
@@ -67,7 +53,7 @@ function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
           </section>
         ))}
       </div>
-    </details>
+    </section>
   );
 }
 
@@ -100,7 +86,8 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         if (!window.location.hash) return;
-        const target = revealDestination(window.location.hash.slice(1));
+        const id = window.location.hash.slice(1);
+        const target = document.getElementById(id === "Beverages" ? "Drinks" : id);
         if (target) target.scrollIntoView({ block: "start", behavior: "instant" });
       });
     }
@@ -135,9 +122,8 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
     };
   }, []);
 
-  function restoreMenu(id: string) {
+  function restoreMenu() {
     if (query) flushSync(() => setQuery(""));
-    revealDestination(id);
   }
 
   return (
@@ -153,9 +139,9 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
       </section>
       <nav ref={navRef} className="rc-menu-nav" aria-label="Menu sections">
         <div className="rc-menu-nav-inner">
-          <a className="rc-menu-nav-special" href="#WeeklySpecials" onClick={() => restoreMenu("WeeklySpecials")}>Weekly Specials</a>
+          <a className="rc-menu-nav-special" href="#WeeklySpecials" onClick={restoreMenu}>Weekly Specials</a>
           {data.groups.map((group) => (
-            <a key={group.id} href={`#${group.id}`} onClick={() => restoreMenu(group.id)}>{group.navLabel}</a>
+            <a key={group.id} href={`#${group.id}`} onClick={restoreMenu}>{group.navLabel}</a>
           ))}
         </div>
       </nav>
@@ -181,7 +167,7 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
         </div>
         <p className="rc-menu-results" aria-live="polite">{search ? `${results} matching menu ${results === 1 ? "item" : "items"}` : ""}</p>
         {search && !results && <p className="rc-menu-no-results">No matching items. Try another search or clear the search to see the full menu.</p>}
-        {filteredGroups.map((group) => <Group key={`${group.id}:${search}`} group={group} searching={Boolean(search)} />)}
+        {filteredGroups.map((group) => <Group key={group.id} group={group} searching={Boolean(search)} />)}
 
       </div>
     </div>

@@ -78,15 +78,14 @@ test("ingredient, description and food-information fields preserve existing text
   assert.match(read("app/menu/food-info.ts"), /vegan/);
 });
 
-test("only main regular sections expand, breakfast defaults open, weekly specials stay visible", () => {
+test("all five main regular sections are always visible; weekly specials stay visible", () => {
   const browser = read("app/menu/menu-browser.tsx");
-  assert.match(browser, /<details id=\{group.id\}/);
-  assert.match(browser, /<summary className=/);
-  assert.match(browser, /element instanceof HTMLDetailsElement/);
+  assert.match(browser, /<section id=\{group.id\}/);
+  assert.match(browser, /rc-menu-group-divider/);
+  assert.doesNotMatch(browser, /<details|<summary|HTMLDetailsElement|rc-menu-chevron/);
   assert.match(browser, /item.ingredients/);
-  assert.match(browser, /open=\{searching \|\| group.id === "Breakfast"\}/);
-  assert.doesNotMatch(browser, /<details key=\{category.id\}/);
   assert.match(browser, /<section key=\{category.id\}/);
+  assert.match(browser, /id === "Beverages" \? "Drinks" : id/);
   const weekly = read("app/menu/weekly-specials.tsx");
   assert.match(weekly, /<section id="WeeklySpecials"/);
   assert.doesNotMatch(weekly, /<details|<summary/);
@@ -94,21 +93,20 @@ test("only main regular sections expand, breakfast defaults open, weekly special
   assert.ok(browser.indexOf('aria-label="Prices and payment"') < browser.indexOf('<WeeklySpecials specials='));
   assert.equal((browser.match(/data.notes.pricing/g) || []).length, 1);
   assert.equal((browser.match(/data.notes.payment/g) || []).length, 1);
-  assert.doesNotMatch(browser, /rc-menu-lunch-crop|rc-menu-group-with-photo/);
 });
-test("section pictures appear in the expanded body, uncropped, alongside category links", () => {
+test("main section divider, uncropped centred photos and centred subcategory links", () => {
   const browser = read("app/menu/menu-browser.tsx");
   const group = browser.slice(browser.indexOf("function Group("), browser.indexOf("export default function MenuBrowser"));
-  const header = group.slice(group.indexOf("<summary"), group.indexOf("</summary>"));
-  assert.doesNotMatch(header, /<Image|group.image/);
-  assert.match(header, /group.title/);
-  assert.ok(group.indexOf("</summary>") < group.indexOf("<Image"));
-  assert.match(group, /rc-menu-group-intro-with-photo/);
-  assert.match(group, /<nav className="rc-menu-category-nav"/);
+  assert.match(group, /<header className="rc-menu-group-divider"/);
+  assert.match(group, /<h2 id=\{.*-title.*\}>\{group.title\}/);
+  assert.ok(group.indexOf("</header>") < group.indexOf("<Image"));
+  assert.ok(group.indexOf("<Image") < group.indexOf('<nav className="rc-menu-category-nav"'));
   assert.match(group, /category.title !== group.title/);
   const css = read("app/menu/menu.css");
-  assert.match(css, /\.rc-menu-group-photo img \{[\s\S]*?height: auto;[\s\S]*?object-fit: contain;/);
-  assert.doesNotMatch(css, /rc-menu-lunch-crop|rc-menu-group-with-photo|rc-menu-group-image/);
+  assert.match(css, /\.rc-menu-group-photo img \{[\s\S]*?height: auto;[\s\S]*?margin-inline: auto;[\s\S]*?object-fit: contain;/);
+  assert.match(css, /\.rc-menu-group-intro \{[\s\S]*?flex-direction: column;[\s\S]*?align-items: center;/);
+  assert.match(css, /\.rc-menu-category-nav \{[\s\S]*?justify-content: center;/);
+  assert.doesNotMatch(css, /rc-menu-lunch-crop|rc-menu-chevron|rc-menu-group-image|rc-menu-group-header/);
 });
 
 test("the original menu hero photos and centred single-column specials style are local", () => {
