@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const pending = [
-  "menu", "contact", "events", "our-tea-and-coffee", "fkf",
+  "menu", "events", "our-tea-and-coffee", "fkf",
   "private-function", "private-cocktail-function", "newpage", "dog-policy", "playground-safety"
 ];
-test("all ten remaining client page routes have a dedicated Coming Soon page", () => {
+test("all nine remaining client page routes have a dedicated Coming Soon page", () => {
   for (const slug of pending) {
     const page = read(`app/${slug}/page.tsx`);
     assert.match(page, /<ComingSoon title="/, slug);

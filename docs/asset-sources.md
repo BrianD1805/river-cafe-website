@@ -45,3 +45,7 @@ All 20 published entries from https://www.therivercafekenya.com/gallery, in orig
 | gallery-18.jpg | 0G9A6354-1920w.jpg | 1920 × 2880 |
 | gallery-19.jpg | 0G9A6334-1920w.jpg | 1920 × 1280 |
 | gallery-20.jpg | 0G9A3815-bfaebc65-1920w.jpg | 1920 × 2880 |
+
+## Contact — Ver-0.004
+
+Contact details and opening hours verified from https://www.therivercafekenya.com/contact. The contact page reuses the locally bundled original Gallery image gallery-01.webp of the café terrace. No additional image downloads or alterations.
