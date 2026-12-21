@@ -1,10 +1,10 @@
-# The River Café — Ver-0.008.1
+# The River Café — Ver-0.008.2
 
 Menu page. All regular menu sections and the existing weekly specials now have a complete, responsive menu design. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All four remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
 
-- Ver-0.008.1: the regular menu sections and their categories are expandable native accordions; weekly specials remain open initially and can be collapsed. Section shortcuts and deep links open the correct panel; search opens matching results. The lunch photo is cropped closer in both appearances.
+- Ver-0.008.2: pricing and payment notices at the top. Only the five main regular menu sections are expandable; Breakfast starts expanded, others start collapsed. Categories within each section are always visible when that section is open. Search opens matching groups and clearing search restores the default state. Section shortcuts and direct links open the correct group. Weekly Specials are permanently visible with ornamental double-rule and diamond dividers. The tighter lunch photograph crop is retained.
 - Separately structured description, listed ingredients, confirmed dietary tags, contains and may-contain allergens. Unreviewed tags/allergens remain null. Only original, clearly stated components are separated; mixed preparation/options/serving text remains in the description and all source text is retained.
 
 - Complete public menu: 263 regular entries across 36 categories and eight published weekly specials (19–25 December 2026). Source wording, descriptions and prices retained; the one missing standalone price is explicitly marked Ask for price. Eggs Benedict retains its published priced variants.
@@ -34,7 +34,7 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.008.1, the npm semver is 0.8.1.
+The version display identifier is 0.008.2, the npm semver is 0.8.2.
 
 ## Deploy and activate the forms
 

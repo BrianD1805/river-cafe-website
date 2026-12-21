@@ -78,12 +78,21 @@ test("ingredient, description and food-information fields preserve existing text
   assert.match(read("app/menu/food-info.ts"), /vegan/);
 });
 
-test("all regular sections and weekly specials have native expandable panels and search/deep-link support", () => {
+test("only main regular sections expand, breakfast defaults open, weekly specials stay visible", () => {
   const browser = read("app/menu/menu-browser.tsx");
   assert.match(browser, /<details id=\{group.id\}/);
   assert.match(browser, /<summary className=/);
   assert.match(browser, /element instanceof HTMLDetailsElement/);
   assert.match(browser, /item.ingredients/);
-  assert.match(read("app/menu/weekly-specials.tsx"), /<details id="WeeklySpecials".* open>/);
+  assert.match(browser, /open=\{searching \|\| group.id === "Breakfast"\}/);
+  assert.doesNotMatch(browser, /<details key=\{category.id\}/);
+  assert.match(browser, /<section key=\{category.id\}/);
+  const weekly = read("app/menu/weekly-specials.tsx");
+  assert.match(weekly, /<section id="WeeklySpecials"/);
+  assert.doesNotMatch(weekly, /<details|<summary/);
+  assert.match(weekly, /rc-specials-divider/);
+  assert.ok(browser.indexOf('aria-label="Prices and payment"') < browser.indexOf('<WeeklySpecials specials='));
+  assert.equal((browser.match(/data.notes.pricing/g) || []).length, 1);
+  assert.equal((browser.match(/data.notes.payment/g) || []).length, 1);
   assert.match(read("app/menu/menu.css"), /rc-menu-lunch-crop img \{ transform: scale\(1.55\)/);
 });

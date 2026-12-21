@@ -26,7 +26,7 @@ function revealDestination(id: string) {
 function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
   const singleCategory = group.categories.length === 1;
   return (
-    <details id={group.id} className="rc-menu-group rc-menu-anchor" open={searching}>
+    <details id={group.id} className="rc-menu-group rc-menu-anchor" open={searching || group.id === "Breakfast"}>
       <summary className={`rc-menu-group-header${group.image ? " rc-menu-group-with-photo" : ""}`}>
         <span className="rc-menu-group-title">
           <span className="rc-menu-group-name">{group.title}</span>
@@ -47,19 +47,11 @@ function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
         </nav>
       )}
       <div className="rc-menu-categories">
-        {group.categories.map((category) => singleCategory ? (
-          <div key={category.id} id={category.id} className="rc-menu-category rc-menu-category-single rc-menu-anchor">
+        {group.categories.map((category) => (
+          <section key={category.id} id={category.id} className="rc-menu-category rc-menu-anchor">
             {category.title !== group.title && <h3>{category.title}</h3>}
             <MenuItems items={category.items} />
-          </div>
-        ) : (
-          <details key={category.id} id={category.id} className="rc-menu-category rc-menu-category-accordion rc-menu-anchor" open={searching}>
-            <summary className="rc-menu-category-summary">
-              <span>{category.title}</span>
-              <span className="rc-menu-chevron" aria-hidden="true" />
-            </summary>
-            <div className="rc-menu-category-items"><MenuItems items={category.items} /></div>
-          </details>
+          </section>
         ))}
       </div>
     </details>
@@ -118,6 +110,10 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
           <h1 id="menu-title">Menu</h1>
           <p>{data.notes.dailySpecials}</p>
           <p className="rc-menu-allergen-notice">Listed ingredients may not be complete. Please tell your waitron about any allergies or dietary requirements before ordering.</p>
+          <aside className="rc-menu-notices" aria-label="Prices and payment">
+            <p>{data.notes.pricing}</p>
+            <p>{data.notes.payment}</p>
+          </aside>
         </div>
       </section>
       <nav className="rc-menu-nav" aria-label="Menu sections">
@@ -146,11 +142,8 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
         </div>
         <p className="rc-menu-results" aria-live="polite">{search ? `${results} matching menu ${results === 1 ? "item" : "items"}` : ""}</p>
         {search && !results && <p className="rc-menu-no-results">No matching items. Try another search or clear the search to see the full menu.</p>}
-        {filteredGroups.map((group) => <Group key={group.id} group={group} searching={Boolean(search)} />)}
-        <aside className="rc-menu-notices" aria-label="Prices and payment">
-          <p>{data.notes.pricing}</p>
-          <p>{data.notes.payment}</p>
-        </aside>
+        {filteredGroups.map((group) => <Group key={`${group.id}:${search}`} group={group} searching={Boolean(search)} />)}
+
       </div>
     </div>
   );

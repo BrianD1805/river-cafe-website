@@ -1,4 +1,4 @@
-# Menu data — Ver-0.008.1
+# Menu data — Ver-0.008.2
 
 The menu is deliberately designed before connecting the database. It uses a structured data contract in `app/menu/menu-data.ts` and a single dataset in `app/menu/menu-data.json`. The public page and menu components depend on the contract, not on the physical storage. No Supabase project, credentials, admin route, or database writes are required for this version.
 
@@ -20,7 +20,7 @@ The menu is deliberately designed before connecting the database. It uses a stru
 5. Implement a server-side data loader returning the existing MenuData contract; render only the published week that applies in Africa/Nairobi. If no valid week exists, show an honest no-current-specials state, not expired dishes. Use appropriate revalidation after publication so public menu reflects changes without another GitHub deployment.
 6. Test admin authorization, data import and updates, public readability, expiry and timezone boundary behaviour. Keep the same public design and Netlify deployment.
 
-The JSON is the working data source for Ver-0.008.1 only. Weekly specials in this build are a dated snapshot, not automatically synchronized with the live original site.
+The JSON is the working data source for Ver-0.008.2 only. Weekly specials in this build are a dated snapshot, not automatically synchronized with the live original site.
 
 ## Recipe and food information — Ver-0.008.1
 
@@ -28,3 +28,5 @@ The JSON is the working data source for Ver-0.008.1 only. Weekly specials in thi
 - The `food-info.ts` catalogue provides selectable dietary symbols and explicit allergen labels. These are rendered only when values are assigned. Null means not reviewed. Empty confirmed arrays do not display a claim of being allergen-free. Do not infer labels from ingredient names, dish names, or category names.
 - Admin should allow independent review of actual ingredients, substitutions, variants, and cross-contact; maintain a reviewed date and reviewer. Publish allergen/dietary tags only after kitchen confirmation. Preserve a separate contains and may-contain declaration and prevent incompatible tags. Recipe or supplier changes should require re-review. Seek the café's local regulatory requirements before launch.
 - The regular menu and weekly specials use the same item renderer. Add/edit these fields in the future admin, not in a separate project. No Supabase is connected yet.
+
+Ver-0.008.2 changes the display only: pricing/payment notes move to the top, main sections alone toggle, Breakfast opens by default, search reveals matching sections, and the weekly specials categories remain permanently visible with ornamental dividers. The JSON dataset and food-information contract are unchanged.
