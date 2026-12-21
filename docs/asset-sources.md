@@ -84,3 +84,10 @@ Published form details and options from /private-function, /private-cocktail-fun
 - `public/images/menu/breakfast.webp` — original Menu page breakfast photograph (`Eggs-579w.png`).
 - `public/images/menu/lunch.webp` — original Menu page lunch photograph (`0G9A4029-546w.jpg`).
 - Both sourced from the existing River Café menu page on 21 December 2026 and converted to WebP. Existing local beverage photograph is reused.
+
+## Ver-0.008.3 — Menu hero
+
+- Desktop photo: original menu page background `0G9A3929-2880w.jpg`, converted to WebP at the original 1920 × 2880 resolution.
+- Mobile photo: original menu page mobile background `0G9A4666-2880w.jpg`, converted to WebP at 1920 × 1280.
+- Both originals were retrieved from the River Café's existing website and bundled locally; no remote image calls.
+- Dancing Script is self-hosted via the Fontsource package (OFL). It is imported on the menu route and applied only to the weekly-special description and ingredient lines.

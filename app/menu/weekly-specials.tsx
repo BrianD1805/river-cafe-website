@@ -1,4 +1,3 @@
-import Image from "next/image";
 import MenuItems from "./menu-items";
 import type { MenuData } from "./menu-data";
 
@@ -20,19 +19,16 @@ export default function WeeklySpecials({ specials }: { specials: MenuData["speci
           <span className="rc-specials-dates">Valid <time dateTime={specials.validFrom}>{dateLabel}</time></span>
           <span className="rc-specials-copy">Ask your waitron about availability and our daily specials.</span>
         </div>
-        <span className="rc-specials-photo rc-menu-lunch-crop">
-          <Image src="/images/menu/lunch.webp" alt="" fill sizes="(max-width: 599px) 100vw, 40vw" priority unoptimized />
-        </span>
       </div>
       <div className="rc-specials-categories">
         {specials.categories.map((category) => (
-          <section key={category.id} className="rc-specials-category" data-special-category={category.id} data-single={category.items.length === 1}>
+          <section key={category.id} className="rc-specials-category" data-special-category={category.id}>
             <div className="rc-specials-divider">
               <span className="rc-specials-divider-line rc-specials-divider-left" aria-hidden="true" />
               <h3>{category.title}</h3>
               <span className="rc-specials-divider-line rc-specials-divider-right" aria-hidden="true" />
             </div>
-            <MenuItems items={category.items} />
+            <MenuItems items={category.items} specials />
           </section>
         ))}
       </div>

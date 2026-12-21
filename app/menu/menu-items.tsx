@@ -1,13 +1,13 @@
 import type { MenuItem } from "./menu-data";
 import { allergenLabels, dietaryLabels } from "./food-info";
 
-export default function MenuItems({ items }: { items: MenuItem[] }) {
+export default function MenuItems({ items, specials = false }: { items: MenuItem[]; specials?: boolean }) {
   return (
-    <ul className="rc-menu-items">
+    <ul className={specials ? "rc-menu-items rc-menu-special-items" : "rc-menu-items"}>
       {items.map((item) => (
         <li className="rc-menu-item" key={item.id} data-menu-item={item.id}>
           <div className="rc-menu-item-line">
-            <h4>{item.name}</h4>
+            <h4>{item.name}</h4>{specials && " "}
             {item.prices.length > 0 && (
               <span className="rc-menu-price">{item.prices.join(" · ")}</span>
             )}
@@ -27,7 +27,7 @@ export default function MenuItems({ items }: { items: MenuItem[] }) {
           )}
           {item.description && <p className="rc-menu-description">{item.description}</p>}
           {item.ingredients && (
-            <p className="rc-menu-ingredients"><strong>Listed ingredients:</strong> {item.ingredients}</p>
+            <p className="rc-menu-ingredients"><strong className={specials ? "rc-menu-visually-hidden" : undefined}>Listed ingredients:</strong> {item.ingredients}</p>
           )}
           {Boolean(item.allergens?.length) && (
             <p className="rc-menu-allergen-line">

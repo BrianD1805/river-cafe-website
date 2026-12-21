@@ -1,4 +1,4 @@
-# Menu data — Ver-0.008.2
+# Menu data — Ver-0.008.3
 
 The menu is deliberately designed before connecting the database. It uses a structured data contract in `app/menu/menu-data.ts` and a single dataset in `app/menu/menu-data.json`. The public page and menu components depend on the contract, not on the physical storage. No Supabase project, credentials, admin route, or database writes are required for this version.
 
@@ -20,7 +20,7 @@ The menu is deliberately designed before connecting the database. It uses a stru
 5. Implement a server-side data loader returning the existing MenuData contract; render only the published week that applies in Africa/Nairobi. If no valid week exists, show an honest no-current-specials state, not expired dishes. Use appropriate revalidation after publication so public menu reflects changes without another GitHub deployment.
 6. Test admin authorization, data import and updates, public readability, expiry and timezone boundary behaviour. Keep the same public design and Netlify deployment.
 
-The JSON is the working data source for Ver-0.008.2 only. Weekly specials in this build are a dated snapshot, not automatically synchronized with the live original site.
+The JSON is the working data source for Ver-0.008.3 only. Weekly specials in this build are a dated snapshot, not automatically synchronized with the live original site.
 
 ## Recipe and food information — Ver-0.008.1
 
@@ -30,3 +30,5 @@ The JSON is the working data source for Ver-0.008.2 only. Weekly specials in thi
 - The regular menu and weekly specials use the same item renderer. Add/edit these fields in the future admin, not in a separate project. No Supabase is connected yet.
 
 Ver-0.008.2 changes the display only: pricing/payment notes move to the top, main sections alone toggle, Breakfast opens by default, search reveals matching sections, and the weekly specials categories remain permanently visible with ornamental dividers. The JSON dataset and food-information contract are unchanged.
+
+Ver-0.008.3 restores the source menu hero (desktop and mobile photos, translucent panel, existing navigation) and uses single-column centred Weekly Specials with inline prices and Dancing Script. The ingredient label is visually hidden on specials, not deleted from the data; regular menu ingredient labels are unaffected. All source menu data is unchanged.

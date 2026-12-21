@@ -1,8 +1,10 @@
-# The River Café — Ver-0.008.2
+# The River Café — Ver-0.008.3
 
 Menu page. All regular menu sections and the existing weekly specials now have a complete, responsive menu design. Homepage event cards now all lead to /events; their approved layout is unchanged. The Gallery, Contact Us, Events page, shared header/sidebar and footer remain unchanged. All four remaining unpublished routes continue to display their internal Coming Soon pages.
 
 ## Build scope
+
+- Ver-0.008.3: restored the original Menu hero with the original desktop and mobile photos, translucent panel, price/payment notices and existing buttons plus the Weekly Specials anchor. Sticky navigation is retained. Specials only are centred, one-column, bold names with inline prices and locally bundled Dancing Script, 30px desktop and 24px mobile, for descriptions/listed ingredients. The decorative dividers, original special data, regular menu layout and accordions remain intact.
 
 - Ver-0.008.2: pricing and payment notices at the top. Only the five main regular menu sections are expandable; Breakfast starts expanded, others start collapsed. Categories within each section are always visible when that section is open. Search opens matching groups and clearing search restores the default state. Section shortcuts and direct links open the correct group. Weekly Specials are permanently visible with ornamental double-rule and diamond dividers. The tighter lunch photograph crop is retained.
 - Separately structured description, listed ingredients, confirmed dietary tags, contains and may-contain allergens. Unreviewed tags/allergens remain null. Only original, clearly stated components are separated; mixed preparation/options/serving text remains in the description and all source text is retained.
@@ -34,7 +36,7 @@ Menu page. All regular menu sections and the existing weekly specials now have a
 ## Verification
 
 From Program Files: npm ci, npm test, npm run lint, npm run typecheck, npm run build.
-The version display identifier is 0.008.2, the npm semver is 0.8.2.
+The version display identifier is 0.008.3, the npm semver is 0.8.3.
 
 ## Deploy and activate the forms
 

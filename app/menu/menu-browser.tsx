@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import Image from "next/image";
 import type { MenuData, MenuGroup } from "./menu-data";
@@ -60,6 +60,7 @@ function Group({ group, searching }: { group: MenuGroup; searching: boolean }) {
 
 export default function MenuBrowser({ data }: { data: MenuData }) {
   const [query, setQuery] = useState("");
+  const navRef = useRef<HTMLElement>(null);
   const search = searchable(query.trim());
   const filteredGroups = search
     ? data.groups.map((group) => ({
@@ -98,6 +99,29 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
     };
   }, []);
 
+  // The same navigation sits over the bottom of the hero and remains
+  // sticky while browsing the menu. Make it opaque when it is pinned.
+  useEffect(() => {
+    let frame = 0;
+    function updateNav() {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const nav = navRef.current;
+        if (!nav) return;
+        const stickyTop = Number.parseFloat(getComputedStyle(nav).top) || 0;
+        nav.dataset.stuck = String(nav.getBoundingClientRect().top <= stickyTop + 1);
+      });
+    }
+    updateNav();
+    window.addEventListener("scroll", updateNav, { passive: true });
+    window.addEventListener("resize", updateNav);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", updateNav);
+      window.removeEventListener("resize", updateNav);
+    };
+  }, []);
+
   function restoreMenu(id: string) {
     if (query) flushSync(() => setQuery(""));
     revealDestination(id);
@@ -105,18 +129,16 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
 
   return (
     <div className="rc-menu-page">
-      <section className="rc-menu-intro" aria-labelledby="menu-title">
-        <div className="rc-menu-container">
+      <section className="rc-menu-hero" aria-labelledby="menu-title">
+        <div className="rc-menu-hero-panel">
           <h1 id="menu-title">Menu</h1>
-          <p>{data.notes.dailySpecials}</p>
-          <p className="rc-menu-allergen-notice">Listed ingredients may not be complete. Please tell your waitron about any allergies or dietary requirements before ordering.</p>
           <aside className="rc-menu-notices" aria-label="Prices and payment">
-            <p>{data.notes.pricing}</p>
+            <p>{data.notes.pricing.replace(/^Menu\s+/, "")}</p>
             <p>{data.notes.payment}</p>
           </aside>
         </div>
       </section>
-      <nav className="rc-menu-nav" aria-label="Menu sections">
+      <nav ref={navRef} className="rc-menu-nav" aria-label="Menu sections">
         <div className="rc-menu-nav-inner">
           <a className="rc-menu-nav-special" href="#WeeklySpecials" onClick={() => restoreMenu("WeeklySpecials")}>Weekly Specials</a>
           {data.groups.map((group) => (
@@ -125,6 +147,10 @@ export default function MenuBrowser({ data }: { data: MenuData }) {
         </div>
       </nav>
       <div className="rc-menu-container rc-menu-content">
+        <div className="rc-menu-intro">
+          <p>{data.notes.dailySpecials}</p>
+          <p className="rc-menu-allergen-notice">Listed ingredients may not be complete. Please tell your waitron about any allergies or dietary requirements before ordering.</p>
+        </div>
         <WeeklySpecials specials={data.specials} />
         <div className="rc-menu-regular-heading">
           <div>

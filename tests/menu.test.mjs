@@ -96,3 +96,21 @@ test("only main regular sections expand, breakfast defaults open, weekly special
   assert.equal((browser.match(/data.notes.payment/g) || []).length, 1);
   assert.match(read("app/menu/menu.css"), /rc-menu-lunch-crop img \{ transform: scale\(1.55\)/);
 });
+
+test("the original menu hero photos and centred single-column specials style are local", () => {
+  const browser = read("app/menu/menu-browser.tsx");
+  const css = read("app/menu/menu.css");
+  const weekly = read("app/menu/weekly-specials.tsx");
+  assert.match(browser, /rc-menu-hero-panel/);
+  assert.match(browser, /ref=\{navRef\} className="rc-menu-nav"/);
+  assert.match(css, /hero-desktop.webp/);
+  assert.match(css, /hero-mobile.webp/);
+  for (const image of ["hero-desktop.webp", "hero-mobile.webp"]) {
+    assert.ok(existsSync(new URL(`../public/images/menu/${image}`, import.meta.url)));
+  }
+  assert.match(weekly, /<MenuItems items=\{category.items\} specials/);
+  assert.match(css, /\.rc-menu-special-items \{\s*grid-template-columns: minmax\(0, 1fr\)/);
+  assert.match(css, /font-family: "Dancing Script"/);
+  assert.match(read("app/menu/page.tsx"), /@fontsource\/dancing-script\/latin-400.css/);
+  assert.match(read("app/menu/menu-items.tsx"), /specials \? "rc-menu-visually-hidden"/);
+});

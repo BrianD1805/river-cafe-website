@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import MenuBrowser from "./menu-browser";
 import { menu } from "./menu-data";
+import "@fontsource/dancing-script/latin-400.css";
 import "./menu.css";
 
 export const metadata: Metadata = {
